@@ -1,0 +1,31 @@
+#+title: 언젠가는
+#+title_en: Someday
+#+artist: 이상은 (Lee Sang-eun)
+#+sort_artist: Lee Sang-eun
+#+language: Korean
+#+spotify: https://open.spotify.com/track/6kjIBvMBIYxy0fWUf9BFem?si=NrRl93WKQlO_33zI8c2FWQ&utm_source=copy-link&sci=spotify%3Acard-config%3A6CHSGwReWbSuJFC5aKWeP4
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 젊은날엔 젊음을 모르고 | jeolmeun naren jeolmeumeul moreugo | When I was young, I didn't know what youth was |
+| 사랑할 땐 사랑이 보이지 않았네 | saranghal ttaen sarangi boiji ananne | When I was in love, I couldn't see it |
+| 하지만 이제 뒤돌아 보니 | hajiman ije dwidora boni | But now that I look back |
+| 우린 젊고 서로 사랑을 했구나 | urin jeomgo seoro sarangeul haetguna | We were young, and we loved each other |
+| 눈물같은 시간의 강위를 | nunmul gateun siganui gangwireul | On the tear-like river of time |
+| 떠내려가는 건 한 다발의 추억 | tteonaeryeoganeun geon han dabarui chueok | A bundle of memories drifts downstream |
+| 그렇게 이제 뒤돌아 보니 | geureoke ije dwidora boni | And so, looking back now |
+| 젊음도 사랑도 아주 소중했구나 | jeolmeumdo sarangdo aju sojunghaetguna | Youth and love were both so precious |
+| 언젠가는 우리 다시 만나리 | eonjenganeun uri dasi mannari | Someday we'll meet again |
+| 어디로 가는지 아무도 모르지만 | eodiro ganeunji amudo moreujiman | Though no one knows where we're going |
+| 언젠가는 우리 다시 만나리 | eonjenganeun uri dasi mannari | Someday we'll meet again |
+| 헤어진 모습 이대로 | heeojin moseup idaero | Just as we were when we parted |
+| 젊은날엔 젊음을 잊었고 | jeolmeun naren jeolmeumeul ijeotgo | When I was young, I forgot I was young |
+| 사랑할 땐 사랑이 흔해만 보였네 | saranghal ttaen sarangi heunhaeman boyeonne | When I was in love, it seemed so ordinary |
+| 하지만 이제 생각해 보니 | hajiman ije saenggakae boni | But now that I think about it |
+| 우린 젊고 서로 사랑을 했구나 | urin jeomgo seoro sarangeul haetguna | We were young, and we loved each other |
+| *언젠가는 우리 다시 만나리 | eonjenganeun uri dasi mannari | Someday we'll meet again |
+| 어디로 가는지 아무도 모르지만 | eodiro ganeunji amudo moreujiman | Though no one knows where we're going |
+| 언젠가는 우리 다시 만나리 | eonjenganeun uri dasi mannari | Someday we'll meet again |
+| 헤어진 모습 이대로 | heeojin moseup idaero | Just as we were when we parted |
