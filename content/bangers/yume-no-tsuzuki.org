@@ -1,0 +1,33 @@
+#+title: 夢の続き
+#+title_en: The Dream Goes On
+#+artist: 竹内まりや (Mariya Takeuchi)
+#+sort_artist: Mariya Takeuchi
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/1BnODvOuKbTnAZYkMVzJCL?si=J2hBgHE9STq8UTgRjwINmQ&utm_source=copy-link&sci=spotify%3Acard-config%3A37nChIlmc9Nj3tx5RwH5Dx
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| Baby baby, don't look so sad | Baby baby, don't look so sad | Baby baby, don't look so sad |
+| There's gonna be a better tomorrow | There's gonna be a better tomorrow | There's gonna be a better tomorrow |
+| 重い扉の向こうは　いつでも青空さ | omoi tobira no mukō wa itsudemo aozora sa | There's always a blue sky beyond that heavy door |
+| 昨日と同じ一日が暮れて | kinō to onaji ichinichi ga kurete | Another day just like yesterday comes to a close |
+| 彼女は深い溜息とともに眠る | kanojo wa fukai tameiki to tomo ni nemuru | She falls asleep with a deep sigh |
+| 果せなかった約束　またひとつ増えただけ | hatasenakatta yakusoku mata hitotsu fueta dake | Just one more promise she couldn't keep |
+| それでも明日を夢見る | sore demo ashita o yumemiru | Still, she dreams of tomorrow |
+| Baby baby, close your eyes | Baby baby, close your eyes | Baby baby, close your eyes |
+| Go back into your endless dream | Go back into your endless dream | Go back into your endless dream |
+| 目覚める頃はとっくに　笑顔が戻ってる | mezameru koro wa tokku ni egao ga modotteru | By the time you wake, your smile will already be back |
+| いい事だけを信じてるうちに | ii koto dake o shinjiteru uchi ni | As long as you keep believing in the good |
+| すべてを許せる自分に会える　いつか | subete o yuruseru jibun ni aeru itsuka | Someday you'll find you can forgive it all |
+| あんなに愛した人も　愛してくれた人も | anna ni aishita hito mo aishite kureta hito mo | The people you loved so much and the ones who loved you |
+| 振り向けば　ただの幻 | furimukeba tada no maboroshi | When you look back, they're just illusions |
+| Baby baby, don't think you're lonely | Baby baby, don't think you're lonely | Baby baby, don't think you're lonely |
+| Don't give up lovin' somebody new | Don't give up lovin' somebody new | Don't give up lovin' somebody new |
+| 繰返される別れに　臆病にならないで | kurikaesareru wakare ni okubyō ni naranaide | Don't let all those goodbyes make you afraid |
+| Ah, 淋しいなんて | Ah, sabishii nante | Ah, feeling lonely— |
+| Ah, 感じるひまもないくらい | Ah, kanjiru hima mo nai kurai | Ah, you won't even have time for that |
+| Baby baby, close your eyes | Baby baby, close your eyes | Baby baby, close your eyes |
+| Go back into your endless dream | Go back into your endless dream | Go back into your endless dream |
+| 果てしない夢の続き　見させてあげるから | hateshinai yume no tsuzuki misasete ageru kara | I'll let you see what comes next in that endless dream |
