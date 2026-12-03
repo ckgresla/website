@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17171A"><meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F5F6">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' https://accounts.google.com/gsi/style; frame-src https://accounts.google.com; connect-src 'self' https://accounts.google.com https://gmail.googleapis.com; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'">
+<meta name="referrer" content="no-referrer"><title>MagicMail</title>
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon-192.png"><link rel="apple-touch-icon" href="./assets/icon-192.png">
+<link rel="preload" href="./assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script></head>
+<body><header class="mobile"><button id="menu">Mailboxes</button><strong id="mobile-title">Inbox</strong><button data-action="search">Search</button><button data-action="compose">New</button></header>
+<div class="app"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+<nav class="index" id="index" aria-label="Mailboxes"></nav>
+<section class="list" id="list" aria-label="Conversations" tabindex="-1"><div id="rows"></div></section>
+<main class="sheet" id="sheet" tabindex="-1"><article class="msg"><h1>MagicMail</h1></article></main></div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="notice" role="status" aria-live="polite"></div><noscript>Enable JavaScript to open MagicMail.</noscript></body></html>
