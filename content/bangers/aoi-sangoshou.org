@@ -6,7 +6,7 @@
 #+spotify: https://open.spotify.com/track/6uPyPOSTwYCgPjYINvXUKl?si=6VuDeuhuRiC6DQF7B5a-0Q&utm_source=copy-link&sci=spotify%3Acard-config%3A50fScj1UaT6oJ1yIygJ9y2
 #+year: 2026
 
-A character sings this song in Shunji Iwai's [[https://filmmovement.com/love-letter][Love Letter (1995)]].
+If you like this tune, you've got to watch [[https://filmmovement.com/love-letter][ラブレター (Love Letter)]]
 
 #+attr_html: :class lyrics
 | Original | Romanization | English |
