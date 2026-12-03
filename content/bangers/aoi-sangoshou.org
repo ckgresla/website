@@ -1,0 +1,33 @@
+#+title: 青い珊瑚礁
+#+title_en: Blue Coral Reef
+#+artist: 松田聖子 (Seiko Matsuda)
+#+sort_artist: Seiko Matsuda
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/6uPyPOSTwYCgPjYINvXUKl?si=6VuDeuhuRiC6DQF7B5a-0Q&utm_source=copy-link&sci=spotify%3Acard-config%3A50fScj1UaT6oJ1yIygJ9y2
+#+year: 2026
+
+A character sings this song in Shunji Iwai's [[https://filmmovement.com/love-letter][Love Letter (1995)]].
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| あゝ私の恋は南の風に乗って走るわ | ā watashi no koi wa minami no kaze ni notte hashiru wa | Ah, my love races on the south wind |
+| あゝ青い風切って走れあの島へ | ā aoi kaze kitte hashire ano shima e | Ah, race through the blue wind, toward that island |
+| あなたと逢うたびに | anata to au tabi ni | Every time I see you |
+| すべてを忘れてしまうの | subete o wasurete shimau no | I forget everything else |
+| はしゃいだ私は Little girl | hashaida watashi wa Little girl | I get all giddy, like a little girl |
+| 熱い胸聞こえるでしょう | atsui mune kikoeru deshō | You can hear my heart pounding, can't you? |
+| 素肌にキラキラ珊瑚礁 | suhada ni kirakira sangoshō | The coral reef shimmers against my bare skin |
+| 二人っきりで流されてもいゝの | futarikkiri de nagasarete mo ii no | I wouldn't mind drifting away, just the two of us |
+| あなたが好き！ | anata ga suki! | I love you! |
+| あゝ私の恋は南の風に乗って走るわ | ā watashi no koi wa minami no kaze ni notte hashiru wa | Ah, my love races on the south wind |
+| あゝ青い風切って走れあの島へ | ā aoi kaze kitte hashire ano shima e | Ah, race through the blue wind, toward that island |
+| 涙がこぼれるの | namida ga koboreru no | My tears start to spill |
+| やさしい目をして見ないで | yasashii me o shite minaide | Don't look at me with such tender eyes |
+| うつ向き加減の Little Rose | utsumuki kagen no Little Rose | A little rose with her head bowed a little |
+| 花びら触れて欲しいの | hanabira furete hoshii no | I want you to touch my petals |
+| 渚は恋のモスグリーン | nagisa wa koi no mosu gurīn | The shore is the moss green of love |
+| 二人の頬が近づいてゆくのよ | futari no hoho ga chikazuite yuku no yo | Our cheeks draw closer and closer |
+| あなたが好き！ | anata ga suki! | I love you! |
+| あゝ私の恋は南の風に乗って走るわ | ā watashi no koi wa minami no kaze ni notte hashiru wa | Ah, my love races on the south wind |
+| あゝ青い風切って走れあの島へ | ā aoi kaze kitte hashire ano shima e | Ah, race through the blue wind, toward that island |
