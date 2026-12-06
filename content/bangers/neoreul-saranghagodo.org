@@ -7,6 +7,8 @@
 #+youtube: https://youtu.be/wTe1ljdLt1E?si=9SaXc9v5bps3FBN8
 #+year: 2026
 
+[[https://youtube.com/watch?v=wTe1ljdLt1E&lc=UgwNkUfyavpFxRKl3gt4AaABAg&si=N_HZvDxRUinn3YTD][Please read this whilst listening.]]
+
 #+attr_html: :class lyrics
 | Original | Romanization | English |
 |------+------+------|
