@@ -1,0 +1,23 @@
+#+title: 기다리겠소
+#+title_en: I'll Wait
+#+artist: 김현식 (Kim Hyun-sik)
+#+sort_artist: Kim Hyun-sik
+#+language: Korean
+#+spotify: https://open.spotify.com/track/4jsciU9yODBo4ZlPV18XmM?si=czKGyOKsQai-MGF4FoqKqA&utm_source=copy-link&sci=spotify%3Acard-config%3A3tI0cUHGq0x1hVPUFXWrR4
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 시간이 흘러갈수록 자꾸만 생각나는 건 | sigani heulleogalsurok jakkuman saenggangnaneun geon | The more time passes, the more I think of you |
+| 너의 탓이 아니라 미운 나의 마음이요 | neoui tasi anira miun naui maeumiyo | It's not your fault; it's this wretched heart of mine |
+| 잊으려 애를 쓸수록 더욱더 생각이 나는 | ijeuryeo aereul sseulsurok deoukdeo saenggagi naneun | The harder I try to forget you, the more you come to mind |
+| 외로움을 이기지 못한 나의 바보 같은 마음 | oeroumeul igiji motan naui babo gateun maeum | This foolish heart of mine just can't bear the loneliness |
+| 기다리겠소.. 영원히 이 생명 다 할 때까지 | gidarigetso.. yeongwonhi i saengmyeong da hal ttaekkaji | I'll wait… forever, until my life is spent |
+| 사랑하겠소.. 영원히 저 태양이 식을 때까지 | saranghagetso.. yeongwonhi jeo taeyangi sigeul ttaekkaji | I'll love you… forever, until the sun grows cold |
+| 언젠가 다시 오리라 행복했던 그 시간들 | eonjenga dasi orira haengbokaetdeon geu sigandeul | One day they'll come back, those happy times |
+| 그래 꼭 올 거야 난 기다리겠소 | geurae kkok ol geoya nan gidarigetso | Yes, they'll surely come again. I'll wait |
+| 기다리겠소.. 영원히 이 생명 끝날 때까지 | gidarigetso.. yeongwonhi i saengmyeong kkeunnal ttaekkaji | I'll wait… forever, until this life comes to an end |
+| 사랑하겠소.. 영원히 저 태양이 식을 때까지 | saranghagetso.. yeongwonhi jeo taeyangi sigeul ttaekkaji | I'll love you… forever, until the sun grows cold |
+| 언젠가 다시 오리라 행복했던 그 시간들 | eonjenga dasi orira haengbokaetdeon geu sigandeul | One day they'll come back, those happy times |
+| 그래 꼭 올 거야 난 기다리겠소.. | geurae kkok ol geoya nan gidarigetso.. | Yes, they'll surely come again. I'll wait… |
