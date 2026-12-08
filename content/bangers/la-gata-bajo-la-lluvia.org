@@ -1,0 +1,42 @@
+#+title: La gata bajo la lluvia
+#+title_en: The Cat in the Rain
+#+artist: Noche Caliente
+#+sort_artist: Noche Caliente
+#+language: Spanish
+#+spotify: https://open.spotify.com/track/4xrJ6HSM0qhXvpjXmSnPmV?si=17sWDDZLRsyLvYaOBq3YNA&utm_source=copy-link&sci=spotify%3Acard-config%3A2KnSufXYN4qkZ09ZZK1lMh
+#+youtube: https://www.youtube.com/watch?v=ZR5aWBmIJ1g
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | English |
+|----------+---------|
+| Amor | My love |
+| Tranquilo, no te voy a molestar | Don't worry, I won't bother you |
+| Mi suerte estaba echada, ya lo sé | I know my fate was already sealed |
+| Y sé que hay un torrente dando vueltas por tu mente | And I know there's a flood of thoughts rushing through your mind |
+| Amor | My love |
+| Lo nuestro solo fue casualidad | What we had was just a chance encounter |
+| La misma hora, el mismo boulevard | The same hour, the same boulevard |
+| No temas, no hay cuidado, no te culpo del pasado | Don't be afraid, it's all right, I don't blame you for the past |
+| Ya lo ves, la vida es así | You see, that's how life is |
+| Tú te vas y yo me quedo aquí | You're leaving, and I'm staying here |
+| Lloverá, y ya no seré tuya | It'll rain, and I won't be yours anymore |
+| Seré la gata bajo la lluvia | I'll be the cat out in the rain |
+| Y maullaré por ti | And I'll meow for you |
+| Amor | My love |
+| Lo sé, no digas nada, de verdad | I know. Really, you don't have to say a thing |
+| Si ves alguna lágrima, perdón | If you see a tear, forgive me |
+| Ya sé que no has querido hacer llorar a un gato herido | I know you didn't mean to make a wounded cat cry |
+| Amor | My love |
+| Si alguna vez nos vemos por ahí | If we ever run into each other |
+| Invítame a un café y hazme el amor | Take me out for coffee and make love to me |
+| Y si ya no vuelvo a verte ojalá que tengas suerte | And if I never see you again, I hope luck is on your side |
+| Ya lo ves, la vida es así | You see, that's how life is |
+| Tú te vas y yo me quedo aquí | You're leaving, and I'm staying here |
+| Lloverá, y ya no seré tuya | It'll rain, and I won't be yours anymore |
+| Seré la gata bajo la lluvia | I'll be the cat out in the rain |
+| Ya lo ves, la vida es así | You see, that's how life is |
+| Tú te vas y yo me quedo aquí | You're leaving, and I'm staying here |
+| Lloverá, y ya no seré tuya | It'll rain, and I won't be yours anymore |
+| Seré la gata bajo la lluvia | I'll be the cat out in the rain |
+| Y maullaré por ti | And I'll meow for you |
