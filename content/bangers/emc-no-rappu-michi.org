@@ -1,0 +1,53 @@
+#+title: EMCのラップ道
+#+title_en: The EMC Way of Rap
+#+artist: Enjoy Music Club
+#+sort_artist: Enjoy Music Club
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/1e33xno932wk7YpHtfv9XL?si=CCeXlWSnRl2PDKFexavpSw&utm_source=copy-link&sci=spotify%3Acard-config%3A7M1odEznHAzjc7iZipPEOW
+#+youtube: https://www.youtube.com/watch?v=UwEB_tAu_4s
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| ☆ あいつも俺も E!M!C! | ☆ aitsu mo ore mo E!M!C! | ☆ Him and me both: E!M!C! |
+| エンジョイ・ミュージック・クラブ E!M!C! | enjoi myūjikku kurabu E!M!C! | Enjoy Music Club: E!M!C! |
+| 年末年始も E!M!C! | nenmatsu nenshi mo E!M!C! | All through the New Year: E!M!C! |
+| エンジョイ・ミュージック・クラブ E!M!C! | enjoi myūjikku kurabu E!M!C! | Enjoy Music Club: E!M!C! |
+| 明日は友達のイベント | ashita wa tomodachi no ibento | My friends have a gig tomorrow |
+| めっちゃかっこいいファンクバンド | meccha kakko ii fanku bando | They're in this ridiculously cool funk band |
+| 月一くらいしかライブやらないけど | tsuki ichi kurai shika raibu yaranai kedo | They only play live about once a month, but |
+| みんな輝いてんだよな ホント | minna kagayaiten da yo na honto | They all shine up there, for real |
+| このままでいいのか俺、ちょっと！ | kono mama de ii no ka ore, chotto! | Wait, am I really okay staying where I am? |
+| 天と地の差が広がるいっぽう | ten to chi no sa ga hirogaru ippō | We're worlds apart, and the gap just keeps growing |
+| 今こそ何かをはじめるべきだと | ima koso nanika o hajimeru beki da to | I figure now's the time to start something |
+| 今日は集まってラップをやるぞ | kyō wa atsumatte rappu o yaru zo | So today we're getting together to rap |
+| コタツを囲んだ俺たち急に | kotatsu o kakonda oretachi kyū ni | We're sitting around the kotatsu, and all of a sudden |
+| リリック書いてる夜10時 | ririkku kaiteru yoru jūji | It's ten at night and we're writing rhymes |
+| 「機は熟した」とはまさにこの事 | “ki wa jukushita” to wa masa ni kono koto | Now this is what they mean by “the time is ripe” |
+| どの子をめがけてラップしよう | dono ko o megakete rappu shiyō | Who should I aim my rap at? |
+| 楽しいけど 難しい音楽 | tanoshii kedo muzukashii ongaku | It's fun, but this music is hard |
+| 自分の声 恥ずかしいとにかく | jibun no koe hazukashii tonikaku | For one thing, I'm embarrassed by my own voice |
+| みかんを食べて 考えてる | mikan o tabete kangaeteru | I'm eating mandarins and thinking |
+| ラップのやり方 黒人文化 | rappu no yarikata kokujin bunka | About how to rap, about Black culture |
+| やりたい事はたくさんあるけど | yaritai koto wa takusan aru kedo | There's so much I want to do, but |
+| やりたいように上手くできない | yaritai yō ni umaku dekinai | I can't pull it off the way I want to |
+| でもここから始めよう | demo koko kara hajimeyō | But let's start right here |
+| 何かを今から始めよう | nanika o ima kara hajimeyō | Let's start something right now |
+| 言いたい事は特にないよ | iitai koto wa toku ni nai yo | I don't have anything in particular to say |
+| それでもうまくいけば採用 | soredemo umaku ikeba saiyō | But if it works, we'll keep it anyway |
+| 友達のライブを見に行こう | tomodachi no raibu o mi ni ikō | Let's go see our friends play |
+| そこからライムを見つけよう | soko kara raimu o mitsukeyō | And find a rhyme in that |
+| ☆ ref. | ☆ ref. | ☆ Repeat the refrain |
+| ラッパーはモテるらしいからやる | rappā wa moteru rashii kara yaru | I don't do it because rappers supposedly get all the attention |
+| んじゃなくてやりたいからやる | n ja nakute yaritai kara yaru | I do it because I want to |
+| これは儲かるなんて度外視のローカルから | kore wa mōkaru nante dogaishi no rōkaru kara | From a local scene that doesn't even think about making money |
+| 一時間電車で揺られたいい時間の間にも | ichijikan densha de yurareta ii jikan no aida ni mo | Even in that good hour rocking along on the train |
+| 知恵を溜めながら進化 | chie o tamenagara shinka | I'm picking things up and growing as I go |
+| 知恵袋クリック 質問を書く | Chiebukuro kurikku shitsumon o kaku | I go to Yahoo! Japan's Q&A site and type a question |
+| 一時間たった 音沙汰なかった | ichijikan tatta otosata nakatta | An hour went by. Not a word |
+| ベストアンサーなんてどこにもなかった！ | besuto ansā nante doko ni mo nakatta! | There wasn't a “best answer” anywhere! |
+| 猫も杓子も E!M!C! | neko mo shakushi mo E!M!C! | Everybody and their cat: E!M!C! |
+| エンジョイ・ミュージック・クラブ E!M!C! | enjoi myūjikku kurabu E!M!C! | Enjoy Music Club: E!M!C! |
+| 心の底から E!M!C! | kokoro no soko kara E!M!C! | From the bottom of our hearts: E!M!C! |
+| エンジョイ・ミュージック・クラブ E!M!C! | enjoi myūjikku kurabu E!M!C! | Enjoy Music Club: E!M!C! |
