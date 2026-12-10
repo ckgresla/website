@@ -1,0 +1,49 @@
+#+title: BYE BYE
+#+artist: SHISHAMO
+#+sort_artist: SHISHAMO
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/3a48At7rlVvVcGV4mN4HIE?si=YFdw8NBhTfmGxscMCDSqHg&utm_source=copy-link&sci=spotify%3Acard-config%3A5DdtFmErLEA48auiqGhF3o
+#+youtube: https://www.youtube.com/watch?v=fCHtQpc73_M
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 空調の効かない　私の部屋 | kūchō no kikanai watashi no heya | My room, where the air conditioning doesn't work |
+| 腐りかけたこの部屋の空気は | kusarikaketa kono heya no kūki wa | The air in here has gone so stale |
+| 私の心まで悲しい記憶に引きずり込む | watashi no kokoro made kanashii kioku ni hikizurikomu | It drags my heart back into sad memories |
+| またいつもと同じ　君のせいにしてる | mata itsumo to onaji kimi no sei ni shiteru | I'm blaming you again, like I always do |
+| 君がもうどこかで笑ってるなんて | kimi ga mō dokoka de waratteru nante | The thought that you're already off somewhere laughing |
+| 信じられないし　信じたくもない | shinjirarenai shi shinjitaku mo nai | I can't believe it, and I don't want to |
+| 身動き取れないフリしてる | miugoki torenai furi shiteru | I pretend I can't move an inch |
+| もう体は動くのに | mō karada wa ugoku noni | Even though my body can move again |
+| 内緒にしてたけど実は私 | naisho ni shiteta kedo jitsu wa watashi | I've kept it a secret, but the truth is |
+| この広い空だって飛べるのに | kono hiroi sora datte toberu noni | I could even fly through this wide-open sky |
+| あーあ　今年の夏も私 | ā a kotoshi no natsu mo watashi | Ah, am I going to spend this summer too |
+| あーあ　抜け出せないままなの？ | ā a nukedasenai mama na no? | Ah, still unable to break free? |
+| そんなのヤダ　絶対ヤダけど | sonna no yada zettai yada kedo | I don't want that. I really don't, but |
+| 考えすぎて　汗掻いちゃってる | kangaesugite ase kaichatteru | I'm thinking so hard I'm breaking a sweat |
+| あーあ　今年の夏は違う | ā a kotoshi no natsu wa chigau | Ah, this summer will be different |
+| あーあ　きっと違うんだから | ā a kitto chigau n dakara | Ah, I know it will be different |
+| 君のことでいつも泣いてた | kimi no koto de itsumo naiteta | I used to cry over you all the time |
+| あの私とはもうバイバイ | ano watashi to wa mō baibai | Now it's bye-bye to that version of me |
+| 別れ際に君に言われたあの言葉 | wakaregiwa ni kimi ni iwareta ano kotoba | Those words you said when we parted |
+| いつまでも　こびりついて | itsu made mo kobiritsuite | Are still stuck in my head |
+| 情けなくて　カッコ悪くて | nasakenakute kakko warukute | I feel pathetic and embarrassed |
+| 君の中で私とのことがもう終わってるのかとか | kimi no naka de watashi to no koto ga mō owatteru no ka toka | Wondering whether, in your mind, we're already over |
+| 一番仕様もないこと　考えてる | ichiban shiyō mo nai koto kangaeteru | I keep thinking about the most pointless things |
+| あーあ　最後まで君はね | ā a saigo made kimi wa ne | Ah, right up to the end, you |
+| あーあ　知らないままだったよ | ā a shiranai mama datta yo | Ah, you never really knew |
+| 本当の私　知った気でいたでしょう？ | hontō no watashi shitta ki de ita deshō? | You thought you knew the real me, didn't you? |
+| 本当はいつも寂しかったし | hontō wa itsumo sabishikatta shi | Truth is, I was lonely all the time |
+| 本当はもっと私笑えるし | hontō wa motto watashi waraeru shi | And I can laugh a lot more than you know |
+| 空を飛んでる姿だって知らないでしょ？ | sora o tonderu sugata datte shiranai desho? | You don't even know what I look like flying, do you? |
+| なにも、知らないでしょ？ | nani mo, shiranai desho? | You don't know a thing, do you? |
+| あーあ　今年の夏も私 | ā a kotoshi no natsu mo watashi | Ah, am I going to spend this summer too |
+| あーあ　抜け出せないままなの？ | ā a nukedasenai mama na no? | Ah, still unable to break free? |
+| そんなのヤダ　絶対ヤダけど | sonna no yada zettai yada kedo | I don't want that. I really don't, but |
+| 考えすぎて　汗掻いちゃってる | kangaesugite ase kaichatteru | I'm thinking so hard I'm breaking a sweat |
+| あーあ　今年の夏は違う | ā a kotoshi no natsu wa chigau | Ah, this summer will be different |
+| あーあ　きっと違うんだから | ā a kitto chigau n dakara | Ah, I know it will be different |
+| 君のことでいつも泣いてた | kimi no koto de itsumo naiteta | I used to cry over you all the time |
+| あの私とはもうバイバイ | ano watashi to wa mō baibai | Now it's bye-bye to that version of me |
