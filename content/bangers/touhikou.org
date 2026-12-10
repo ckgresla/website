@@ -1,0 +1,58 @@
+#+title: 逃避行
+#+title_en: Escape
+#+artist: Eve
+#+sort_artist: Eve
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/5Xg3ixE8imcxa3QKnH8ldi?si=Br9GVAjPQDaLKCkPFdrITg&utm_source=copy-link&sci=spotify%3Acard-config%3A43ezX9D9W9fp1Fj70DxNaM
+#+youtube: https://www.youtube.com/watch?v=uWZ6VyQ-cMI
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 夢のまにまに 言葉の端から | yume no manimani kotoba no hashi kara | Following wherever the dream leads, from the edges of words |
+| くらりくらりと 夜の狭間から | kurari kurari to yoru no hazama kara | Swaying, dizzy, out through the cracks in the night |
+| 抜け出してしまいたい うざったい言を吐く始末 | nukedashite shimaitai uzattai koto o haku shimatsu | I want to break free, but all I do is spit out irritating words |
+| いつの間にか女々しくなったのか | itsu no ma ni ka memeshiku natta no ka | When did I get so spineless? |
+| はたまたはなからこうだったのか | hatamata hana kara kō datta no ka | Or was I like this from the start? |
+| 飲み込んでしまいたい 眩暈 退屈なこの世界 | nomikonde shimaitai memai taikutsu na kono sekai | I want to swallow it all: the dizziness, this boring world |
+| 自由自在 幽玄自在 | jiyū jizai yūgen jizai | Free to do as I please, free to move through mystery |
+| 常に中心的 自己中のない姿 | tsune ni chūshinteki jikochū no nai sugata | Always at the center without making it all about yourself |
+| 喉が枯れたって 燻ぶったって | nodo ga karetatte kusubuttatte | Even if I go hoarse, even if I just smolder |
+| それもいい思い出 | sore mo ii omoide | That'll be a good memory too |
+| 心を塞いで 殻にこもって | kokoro o fusaide kara ni komotte | I shut my heart and retreat into my shell |
+| 未熟な焦燥巻いてほら | mijuku na shōsō maite hora | Look at me winding myself up with all this childish impatience |
+| 何も残っちゃいない | nani mo nokotcha inai | There's nothing left |
+| 誰も相手にしちゃくれない | dare mo aite ni shicha kurenai | No one will give me the time of day |
+| 風邪は治んねえ | kaze wa naonnē | I can't shake this cold |
+| 金は貯まんねえ | kane wa tamannē | I can't save a dime |
+| 死んだようなもん | shinda yō na mon | I'm as good as dead |
+| だから | dakara | So |
+| その目はなんだ まだ終わっちゃいない未来 | sono me wa nan da mada owatcha inai mirai | What's with that look? The future's not over yet |
+| 息急いで ただ痛くて ただ痛くて 君の刃 | iki isoide tada itakute tada itakute kimi no yaiba | My breath comes fast. It just hurts, it just hurts, that blade of yours |
+| それもわかってる 真実は死海 見えない未来 | sore mo wakatteru kotae wa shikai mienai mirai | I know that too. The answer is the Dead Sea, a future I can't see |
+| また夜を超えて ただ痛くて ただ痛くて 悶えていた | mata yoru o koete tada itakute tada itakute modaete ita | I make it through another night. It just hurts, it just hurts, and I'm writhing |
+| 因果応報ね くたばってたまるかってインスパイヤして | inga ōhō ne kutabatte tamaru ka tte insupaiya shite | What goes around comes around. It fires me up: like hell I'm giving in |
+| 僕にもしも才能があるなら | boku ni moshimo sainō ga aru nara | If I had any talent at all |
+| きらりきらりと 夢を謳えたら | kirari kirari to yume o utaetara | If I could sing my dreams out and make them shine |
+| 幸せでいたいな うざったい言を吐く始末 | shiawase de itai na uzattai koto o haku shimatsu | I wish I could be happy, but all I do is spit out irritating words |
+| 美しいほどに反吐が出そうになる | utsukushii hodo ni hedo ga desō ni naru | The more beautiful it is, the more it makes me want to throw up |
+| 僻み妬みに苛まれてしまう | higami netami ni sainamarete shimau | I let resentment and envy eat away at me |
+| 自信を失ってく これが本当の僕みたい | jishin o ushinatteku kore ga hontō no boku mitai | I'm losing my confidence. I guess this is the real me |
+| モブの人生 | mobu no jinsei | The life of a background character |
+| これが運命 | kore ga unmei | This is my fate |
+| 無敵にもなれぬまま | muteki ni mo narenu mama | And I never did become invincible |
+| 時間がないんだ まだ終わっちゃいない未来 | jikan ga nai n da mada owatcha inai mirai | I'm running out of time. The future's not over yet |
+| 息急いで ただ痛くて ただ痛くて 君の刃 | iki isoide tada itakute tada itakute kimi no yaiba | My breath comes fast. It just hurts, it just hurts, that blade of yours |
+| それもわかってる 真実は死海 見えない未来 | sore mo wakatteru kotae wa shikai mienai mirai | I know that too. The answer is the Dead Sea, a future I can't see |
+| また夜を超えて ただ痛くて ただ痛くて 悶えていた | mata yoru o koete tada itakute tada itakute modaete ita | I make it through another night. It just hurts, it just hurts, and I'm writhing |
+| 因果応報ね くたばってたまるかってインスパイヤして | inga ōhō ne kutabatte tamaru ka tte insupaiya shite | What goes around comes around. It fires me up: like hell I'm giving in |
+| 息急いで ただ痛くて ただ痛くて 君の刃 | iki isoide tada itakute tada itakute kimi no yaiba | My breath comes fast. It just hurts, it just hurts, that blade of yours |
+| それもわかってる 真実は死海 見えない未来 | sore mo wakatteru kotae wa shikai mienai mirai | I know that too. The answer is the Dead Sea, a future I can't see |
+| また夜を超えて ただ痛くて ただ痛くて 悶えていた | mata yoru o koete tada itakute tada itakute modaete ita | I make it through another night. It just hurts, it just hurts, and I'm writhing |
+| 因果応報ね くたばってたまるかってインスパイヤして | inga ōhō ne kutabatte tamaru ka tte insupaiya shite | What goes around comes around. It fires me up: like hell I'm giving in |
+| 風邪は治んねえ | kaze wa naonnē | I can't shake this cold |
+| 金は貯まんねえ | kane wa tamannē | I can't save a dime |
+| 死んだようなもん | shinda yō na mon | I'm as good as dead |
+| だから | dakara | So |
+| その目はなんだ まだ終わっちゃいない未来 | sono me wa nan da mada owatcha inai mirai | What's with that look? The future's not over yet |
