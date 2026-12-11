@@ -1,0 +1,32 @@
+#+title: Meu Juramento
+#+title_en: My Vow
+#+artist: Márcio Faraco
+#+sort_artist: Márcio Faraco
+#+language: Portuguese
+#+spotify: https://open.spotify.com/track/5UmEN8N0PjYvDdX8D8YsTO?si=k9y2W30zSx2KXMeCWTjjtg&utm_source=copy-link&sci=spotify%3Acard-config%3A4aY31dlnbDfYENNeUTrY4p
+#+youtube: https://www.youtube.com/watch?v=SEJXJvb3yWQ
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | English |
+|----------+---------|
+| Acabei de quebrar meu juramento | I've just broken my vow |
+| No lado de dentro do meu coração | Deep inside my heart |
+| A faca me corta, a vida me escapa | The knife cuts me, and life slips away |
+| O fio da faca nas mãos da paixão | The knife's edge in the hands of passion |
+| No que dei meu grito foi como se nada | I cried out, and it was as if nothing had happened |
+| Foi como um segredo fugindo da boca | Like a secret slipping from my lips |
+| Temores domados, rancores dormidos | Fears tamed, grudges lying dormant |
+| Juras guardadas de um amor fingido | Vows tucked away from a love that was only for show |
+| Mas se a razão insiste em me julgar | But if reason insists on putting me on trial |
+| Que testemunhas tenho a meu favor ? | Who can testify in my defense? |
+| Aquele nosso velho amor morreu | That old love of ours died |
+| Morreu de velho aquele nosso amor | It died of old age, that love of ours |
+| Você não pode me condenar | You can't condemn me |
+| Nem tem motivos pra estar triste assim | And you have no reason to be this sad |
+| Tudo que eu fiz foi não querer perpetuar | All I did was refuse to keep |
+| Um sentimento que morria | A dying feeling alive |
+| A paixão não sabia esperar | Passion didn't know how to wait |
+| Vive no tempo da flor, fugaz | It lives only as long as a flower blooms |
+| Aproveitou da distração pra se instalar | It moved in while no one was looking |
+| E apunhalou o nosso amor por trás | And stabbed our love in the back |
