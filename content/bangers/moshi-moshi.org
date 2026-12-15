@@ -1,0 +1,38 @@
+#+title: Moshi, Moshi
+#+title_en: Hello, Hello
+#+artist: Os Cariocas
+#+sort_artist: Os Cariocas
+#+language: Portuguese
+#+spotify: https://open.spotify.com/track/7dYsJDa9CWHRGfRwSluuNu?si=eWw-AvdvRmqERD5qdxPcsA&utm_source=copy-link&sci=spotify%3Acard-config%3A3A1J9Gh83qCHWLvv3delYp
+#+youtube: https://www.youtube.com/watch?v=xmOWc1G8vqQ
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | English |
+|----------+---------|
+| Moshi, Moshi | Hello, hello |
+| Quero ficar por aqui | I want to stay around here |
+| Ficar pertinho de ti | Stay right here close to you |
+| Eu e meu violão | Just me and my guitar |
+| Moshi, Moshi | Hello, hello |
+| Quero fazer para ti | I want to write you |
+| Uma nova canção | A new song |
+| A canção do verão | A summer song |
+| Do verão do Japão | For the summer in Japan |
+| Kuzukiri | Kuzukiri |
+| Eu vou comer por aí | I'll eat some while I'm here |
+| Até você descobrir | Until you find out |
+| Toda a minha paixão | Just how much passion I feel |
+| Kuzukiri | Kuzukiri |
+| E esse seu jeito de rir | And that way you laugh |
+| Fez o meu coração | Made my heart |
+| Se encher de calor | Fill with the warmth |
+| Desse sol do Japão | Of this Japanese sun |
+| Hai, vim do Rio de Janeiro | Yes, I came from Rio de Janeiro |
+| Hai, né, andei o mundo inteiro | Yeah, you know, I've traveled the whole world |
+| Para te ter, para te ver | To be with you, to see you |
+| Em terra tão distante | In a land so far away |
+| Hai, né esse som brasileiro | Yeah, you know, this Brazilian sound |
+| Me faz não ser tão estrangeiro | Makes me feel less like a foreigner |
+| Quero ficar com você | I want to stay with you |
+| No Rio ou no Japão | In Rio or in Japan |
