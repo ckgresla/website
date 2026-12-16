@@ -1,0 +1,30 @@
+#+title: 이해할께
+#+title_en: I'll Understand
+#+artist: 김현성 (Kim Hyun-sung)
+#+sort_artist: Kim Hyun-sung
+#+language: Korean
+#+spotify: https://open.spotify.com/track/5LRPyRM9EBd7R2aqFr6Nfw?si=gLJX4oQfT-qC3z6mRr5MUA&utm_source=copy-link&sci=spotify%3Acard-config%3A3IPQSD9I95WpYbHuKgtNHA
+#+youtube: https://www.youtube.com/watch?v=XfOT-5fcDa0
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 너의 손을 잡고서 거닐 사람 있는지 | neoui soneul japgoseo geonil saram inneunji | Is there someone to take your hand and walk with you? |
+| 지금 헤어졌어도 다시 보고픈 사람 있는지 | jigeum heeojyeosseodo dasi bogopeun saram inneunji | Someone you want to see again even though you just said goodbye? |
+| 네가 아플 때에도 대신 아파해 주고 | nega apeul ttaeedo daesin apahae jugo | Someone who would hurt in your place when you're in pain |
+| 항상 너의 사진을 품고 다니는 사람 있는지 | hangsang neoui sajineul pumgo danineun saram inneunji | And always carries a photo of you with them? |
+| 슬퍼도 이해해 줄게 | seulpeodo ihaehae julge | Even if it makes me sad, I'll understand |
+| 우리 지난 날 잊는다 해도 | uri jinan nal inneunda haedo | Even if you forget the days we shared |
+| 이제는 너의 곁에서 돌봐 줄 수가 나는 없잖아 | ijeneun neoui gyeoteseo dolbwa jul suga naneun eopjana | I can't be by your side to look after you anymore, can I? |
+| 걱정이 돼도 | geokjeongi dwaedo | Even if I worry |
+| 이젠 부모님에게 소개하고픈 사람 있는지 | ijen bumonimege sogaehagopeun saram inneunji | Is there someone now you'd like to introduce to your parents? |
+| 슬퍼도 그러길 바래 | seulpeodo geureogil barae | Even if it makes me sad, I hope there is |
+| 우리 지난 날 잊는다 해도 | uri jinan nal inneunda haedo | Even if you forget the days we shared |
+| 이제는 너의 곁에서 돌봐 줄 수가 나는 없잖아 | ijeneun neoui gyeoteseo dolbwa jul suga naneun eopjana | I can't be by your side to look after you anymore, can I? |
+| 슬퍼도 그러길 바래 | seulpeodo geureogil barae | Even if it makes me sad, I hope there is |
+| 너는 외로움 몰랐으면 해 | neoneun oeroum mollasseumyeon hae | I hope you never know loneliness |
+| 나처럼 어떤 누구도 사랑 못하면 | nacheoreom eotteon nugudo sarang motamyeon | If you can't love anyone, like me |
+| 그러면 안돼 | geureomyeon andwae | I don't want that for you |
+| 나처럼 네가 외롭고 매일 어렵게 잠든다면 | nacheoreom nega oeropgo maeil eoryeopge jamdeundamyeon | If you were lonely like me and struggled to fall asleep every night |
+| 나는 더 슬플테니 | naneun deo seulpeul teni | I'd be even sadder |
