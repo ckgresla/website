@@ -4,6 +4,7 @@
 #+sort_artist: Sonu Nigam
 #+language: Hindi / Punjabi
 #+spotify: https://open.spotify.com/track/2W6bC4K4e6y42HnYTA5yHO?si=1_ElKgg1Q0-LqWPVUL06Og&utm_source=copy-link
+#+youtube: https://www.youtube.com/watch?v=0gtDICWPTyA
 #+year: 2026
 
 #+attr_html: :class lyrics
