@@ -1,0 +1,78 @@
+#+title: ¿Qué Pasa Contigo?
+#+title_en: What's Going On With You?
+#+artist: Willie Rosario & Gilberto Santa Rosa
+#+sort_artist: Willie Rosario
+#+language: Spanish
+#+spotify: https://open.spotify.com/track/49HpLlsebKtlGRezBlvaBM?si=GDcLUv-VQNCNR-X8fC283A&utm_source=copy-link&sci=spotify%3Acard-config%3A0PizjBwv3f1KFc5TjlkCNb
+#+youtube: https://www.youtube.com/watch?v=eNTRzVIuNl0
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | English |
+|----------+---------|
+| Otra vez, suena el teléfono otra vez | Again, the phone rings again |
+| y una voz grabada me contesta, | and a recorded voice answers, |
+| me dice: que tu no estás. | telling me you're not there. |
+| Otra vez, espero el tono y dejo mi nombre | Again, I wait for the beep and leave my name |
+| a ver si esta vez consigo respuesta, | to see if this time I get an answer, |
+| te apiadas de mí. | if you'll take pity on me. |
+| Es el último mensaje que te voy a dejar... | This is the last message I'm going to leave you… |
+| ya me cansé de llamar. | I'm tired of calling. |
+| ¿Qué te pasa que no se de tí? | What's going on with you? I haven't heard from you. |
+| Quiero saber que ocurre contigo, | I want to know what's going on with you, |
+| qué sucede en vez de cariño, | what's happened? Instead of affection, |
+| encuentro de pronto que todo es olvido. | I suddenly find it's all been forgotten. |
+| ¿Qué te pasa que no se de tí? | What's going on with you? I haven't heard from you. |
+| Que otro amor en tu vida ha surgido, | Has a new love come into your life? |
+| que tu quieres no te haga dado | What do you want that I haven't given you, |
+| para ir a buscarlo como sin motivo. | that you'd go looking for it, seemingly for no reason? |
+| Yo quiero que tú me contestes, | I want you to answer me, |
+| y no volveré a preguntar: | and I won't ask again: |
+| ¿Qué pasa dí? Yo quiero saber... | Tell me what's going on. I want to know… |
+| ¿Qué pasa contigo? | What's going on with you? |
+| Otra vez, suena el teléfono otra vez | Again, the phone rings again |
+| y una dulce voz me dice: | and a sweet voice says: |
+| no hay nadie en casa, gracias por llamar. | no one's home, thanks for calling. |
+| Y no se, ¿En qué camino te has metido? | And I don't know, what path have you gone down? |
+| Yo nunca a ti, te di motivos | I never gave you any reason |
+| para que no me quieras contestar. | not to want to answer me. |
+| Es el último mensaje que te voy a dejar... | This is the last message I'm going to leave you… |
+| ya me cansé de llamar. | I'm tired of calling. |
+| ¿Qué te pasa que no se de tí? | What's going on with you? I haven't heard from you. |
+| Quiero saber que ocurre contigo, | I want to know what's going on with you, |
+| qué sucede en vez de cariño, | what's happened? Instead of affection, |
+| encuentro de pronto que todo es olvido. | I suddenly find it's all been forgotten. |
+| ¿Qué te pasa que no se de tí? | What's going on with you? I haven't heard from you. |
+| Que otro amor en tu vida ha surgido, | Has a new love come into your life? |
+| que tu quieres no te haga dado | What do you want that I haven't given you, |
+| para ir a buscarlo como sin motivo. | that you'd go looking for it, seemingly for no reason? |
+| Yo quiero que tú me contestes, | I want you to answer me, |
+| y no volveré a preguntar: | and I won't ask again: |
+| ¿Qué pasa dí? Yo quiero saber... | Tell me what's going on. I want to know… |
+| ¿Qué pasa contigo? | What's going on with you? |
+| ¿Qué te pasa que no se de tí? ¿Dime que te pasa? | What's going on with you? I haven't heard from you. Tell me what's going on. |
+| pregones | Improvised calls |
+| Dime qué te ocurre, dí qué te sucede, | Tell me what's going on, tell me what's happened to you, |
+| por qué no contestas, dí por qué no me llamas. | why don't you answer? Tell me why you don't call. |
+| oye | Listen |
+| Esa bendita máquina... | That blasted machine… |
+| es la que contesta todas mis llamadas. | it's the one that answers all my calls. |
+| Ay qué te pasa que no se te ve, | Oh, what's going on with you? You're nowhere to be seen. |
+| estás enojada o tal vez no te hago falta. | Are you angry, or maybe you don't miss me? |
+| Willie Rosario | Willie Rosario |
+| Dime por qué, sólo dime por qué | Tell me why, just tell me why |
+| tú no me contestas las llamadas | you don't answer my calls, |
+| por qué no pasas por mi casa. | why you don't come by my place. |
+| No te di motivo pa´ que te enojes conmigo | I gave you no reason to get angry with me |
+| yo te no hice nada | I didn't do anything to you |
+| para que tú te enojaras. | that would make you angry. |
+| ¿Dime qué te pasa? | Tell me what's going on with you. |
+| Pregones | Improvised calls |
+| Cariño, olvido de la risa al llanto, | Affection, forgetting, from laughter to tears, |
+| se apagó la llama. | the flame went out. |
+| Sin explicación te desapareces, | You disappear without explanation, |
+| de la noche a la mañana. | overnight. |
+| Y a mi la vida desecha, | And life casts me aside, |
+| toda la mente me ciega y me daña. | it blinds my mind and hurts me. |
+| Y que me confundes | And you leave me confused |
+| con tu actitud tan extraña. | with the strange way you're acting. |
