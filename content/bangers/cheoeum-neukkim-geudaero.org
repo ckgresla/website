@@ -1,0 +1,35 @@
+#+title: 처음 느낌 그대로
+#+title_en: Just as I Felt at First
+#+artist: 이소라 (Lee So-ra)
+#+sort_artist: Lee So-ra
+#+language: Korean
+#+spotify: https://open.spotify.com/track/2ZNUK5het1OwJvjkVzzoNC?si=WWZM9ANNT_mmLJustnMdWQ&utm_source=copy-link&sci=spotify%3Acard-config%3A1lVdRfDqrrTxISqlDpnpUg
+#+youtube: https://www.youtube.com/watch?v=uo39J1lwO-I
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 남다른 길을 가는 내게 | namdareun gireul ganeun naege | As I took a different path, |
+| 넌 아무 말 하지 않았지 | neon amu mal haji anatji | You didn't say a word to me |
+| 기다림에 지쳐가는 것 다 알고 있어 | gidarime jichyeoganeun geot da algo isseo | I know the waiting is wearing you down |
+| 아직 더 가야하는 내게 | ajik deo gayahaneun naege | With so far still left for me to go, |
+| 넌 기대할 수도 없겠지 | neon gidaehal sudo eopgetji | I suppose you can't expect much from me |
+| 그 마음이 식어가는 것 난 너무 두려워 | geu maeumi sigeoganeun geot nan neomu duryeowo | I'm so afraid your feelings are cooling |
+| 어제 널 보았을 때 | eoje neol boasseul ttae | When I saw you yesterday, |
+| 눈 돌리던 날 잊어줘 | nun dollideon nal ijeojwo | Please forget how I looked away |
+| 내가 사랑하면 사랑한단 말 대신 | naega saranghamyeon saranghandan mal daesin | When I'm in love, instead of saying so, |
+| 차갑게 대하는걸 알잖아 | chagapge daehaneungeol aljana | You know I act cold |
+| 오늘 널 멀리하며 | oneul neol meollihamyeo | Today I'm keeping my distance from you; |
+| 혼자 있는 날 믿어줘 | honja inneun nal mideojwo | Please trust me, even as I keep to myself |
+| 내가 차마 네게 할 수 없는 말 그건 | naega chama nege hal su eomneun mal geugeon | The words I can't bring myself to say to you are these: |
+| 사랑해 처음 느낌 그대로 | saranghae cheoeum neukkim geudaero | I love you, just as I did at first |
+| 어제 널 보았을 때 | eoje neol boasseul ttae | When I saw you yesterday, |
+| 눈 돌리던 날 잊어줘 | nun dollideon nal ijeojwo | Please forget how I looked away |
+| 내가 사랑하면 사랑한단 말 대신 | naega saranghamyeon saranghandan mal daesin | When I'm in love, instead of saying so, |
+| 차갑게 대하는걸 알잖아 | chagapge daehaneungeol aljana | You know I act cold |
+| 오늘 널 멀리하며 | oneul neol meollihamyeo | Today I'm keeping my distance from you; |
+| 혼자 있는 날 믿어줘 | honja inneun nal mideojwo | Please trust me, even as I keep to myself |
+| 내가 차마 네게 할 수 없는 말 그건 | naega chama nege hal su eomneun mal geugeon | The words I can't bring myself to say to you are these: |
+| 사랑해 처음 느낌 그대로 | saranghae cheoeum neukkim geudaero | I love you, just as I did at first |
+| 처음 느낌 그대로 | cheoeum neukkim geudaero | Just as I felt at first |
