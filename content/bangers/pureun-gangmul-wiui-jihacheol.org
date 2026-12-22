@@ -1,0 +1,24 @@
+#+title: 푸른 강물 위의 지하철
+#+title_en: A Subway Train over the Blue River
+#+artist: 권진원 (Kwon Jin Won)
+#+sort_artist: Kwon Jin Won
+#+language: Korean
+#+spotify: https://open.spotify.com/track/3IKXqdOSaZ2QNzK2vN0Cwv?si=HxtnMQZpTYKDHWkOqSE-sA&utm_source=copy-link&sci=spotify%3Acard-config%3A33ArlcUErb26JGwcZ1kLxk
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 푸른 강물 지하철 멀어지는 풍경들 | pureun gangmul jihacheol meoreojineun punggyeongdeul | A blue river, a subway train, the scenery receding |
+| 소중했던 많은 것들이 사라지지 않기를 | sojunghaetdeon maneun geotdeuri sarajiji ankireul | I hope the many things I held dear won't fade away |
+| 참 오랜만에 만났죠 학교 시절 친구들 | cham oraenmane mannatjyo hakgyo sijeol chingudeul | I saw my school friends for the first time in ages |
+| 다른 선택 다른 이야기 다른 사랑 다른 꿈 | dareun seontaek dareun iyagi dareun sarang dareun kkum | Different choices, different stories, different loves, different dreams |
+| 저 멀리 대교 위로 하루 해가 질 때 | jeo meolli daegyo wiro haru haega jil ttae | As the sun sets over the bridge in the distance, |
+| 내가 가지않은 그 모든 길이 하나 둘 생각나 | naega gaji aneun geu modeun giri hana dul saenggangna | All the roads I didn't take come to mind, one by one |
+| 잘 걸어 온거죠 후회하지 않아요 | jal georeo on geojyo huhoehaji anayo | I've done all right coming this far. I have no regrets |
+| 나의 선택 나의 이야기 나의 사랑 나의 꿈 | naui seontaek naui iyagi naui sarang naui kkum | My choices, my story, my love, my dreams |
+| 저 멀리 대교 위로 하루 해가 질 때 | jeo meolli daegyo wiro haru haega jil ttae | As the sun sets over the bridge in the distance, |
+| 내가 가지않은 그 모든 길이 하나 둘 생각나 | naega gaji aneun geu modeun giri hana dul saenggangna | All the roads I didn't take come to mind, one by one |
+| 잘 걸어 온거죠 후회하지 않아요 | jal georeo on geojyo huhoehaji anayo | I've done all right coming this far. I have no regrets |
+| 나의 선택 나의 이야기 나의 사랑 나의 꿈 | naui seontaek naui iyagi naui sarang naui kkum | My choices, my story, my love, my dreams |
+| 음음음 | eum eum eum | Mm, mm, mm |
