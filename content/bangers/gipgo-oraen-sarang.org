@@ -4,8 +4,9 @@
 #+sort_artist: Kwon Jin Won
 #+language: Korean
 #+spotify: https://open.spotify.com/track/25ZWn97nMA1B0oUxAom4EP?si=99997cf696b8409f
-#+youtube: https://www.youtube.com/watch?v=I5bNxZm4FZ0
 #+year: 2026
+
+[[https://youtu.be/I5bNxZm4FZ0?is=wRftaAGeGYvAiCG6][Watch the EBS Space Gonggam performance (2007)]]
 
 #+attr_html: :class lyrics
 | Original | Romanization | English |

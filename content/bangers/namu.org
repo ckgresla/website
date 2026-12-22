@@ -7,7 +7,7 @@
 #+youtube: https://youtu.be/-OA1518gudU?is=qGsCX7bg5LDOidB7
 #+year: 2026
 
-[[https://youtu.be/fmTUdP9f5uU?is=JWEGZj3XBd4xK-df][YouTube live recording]]
+[[https://youtu.be/fmTUdP9f5uU?is=14AayT5m1e6UsoYz][Watch live on KBS Open Concert (2020)]]
 
 #+attr_html: :class lyrics
 | Original | Romanization | English |
