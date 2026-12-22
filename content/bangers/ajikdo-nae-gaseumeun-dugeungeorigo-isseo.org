@@ -1,0 +1,35 @@
+#+title: 아직도 내 가슴은 두근거리고 있어
+#+title_en: My Heart Still Flutters
+#+artist: 권진원 (Kwon Jin Won)
+#+sort_artist: Kwon Jin Won
+#+language: Korean
+#+spotify: https://open.spotify.com/track/13gY0YuQF3qh9qDVwgQopC?si=DqmwxCi1TN-2ABhXEGZ3qg&utm_source=copy-link&sci=spotify%3Acard-config%3A5dCKWPbx6caaZf1p2KWWUr
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 아직도 내 가슴은 두근거리고 있어 | ajikdo nae gaseumeun dugeungeorigo isseo | My heart is still fluttering |
+| 이제 그만 그럴 때도 되었는데 | ije geuman geureol ttaedo doeeonneunde | Though by now it ought to have settled down |
+| 떠나간 것은 그냥 그대로 내버려둬 | tteonagan geoseun geunyang geudaero naebeoryeodwo | Just let what's gone stay gone |
+| 다시 한 번 해보는 거야 | dasi han beon haeboneun geoya | I'll give it one more try |
+| 지금도 외로움이 나를 부르고 있어 | jigeumdo oeroumi nareul bureugo isseo | Even now, loneliness is calling to me |
+| 아직도 그리움은 내 곁에 서 있는데 | ajikdo geuriumeun nae gyeote seo inneunde | And longing is still standing by my side |
+| 사랑한 것은 그냥 그대로 내버려둬 | saranghan geoseun geunyang geudaero naebeoryeodwo | Just leave what I loved as it is |
+| 다시 한 번 해보는 거야 | dasi han beon haeboneun geoya | I'll give it one more try |
+| 비가 내리면 흠뻑 젖으면 돼 | biga naerimyeon heumppeok jeojeumyeon dwae | If it rains, I can just let myself get soaked |
+| 바람이 불면 조금 흔들리겠지만 | barami bulmyeon jogeum heundeulligetjiman | Though I might sway a little when the wind blows |
+| 이 세상에 나만 혼자 있는 것 같아 | i sesange naman honja inneun geot gata | It feels like I'm the only one alone in this world |
+| 당신에게 이렇게 노래하고 있지만 | dangsinege ireoke noraehago itjiman | Even though I'm here singing to you like this |
+| 아직도 내 가슴은 두근거리고 있어 | ajikdo nae gaseumeun dugeungeorigo isseo | My heart is still fluttering |
+| 외로움도 그리움도 생각나지 않아 | oeroumdo geuriumdo saenggangnaji ana | Neither loneliness nor longing comes to mind |
+| 떠나간 것은 그냥 그대로 내버려둬 | tteonagan geoseun geunyang geudaero naebeoryeodwo | Just let what's gone stay gone |
+| 다시 한 번 해보는 거야 | dasi han beon haeboneun geoya | I'll give it one more try |
+| 비가 내리면 흠뻑 젖으면 돼 | biga naerimyeon heumppeok jeojeumyeon dwae | If it rains, I can just let myself get soaked |
+| 바람이 불면 조금 흔들리겠지만 | barami bulmyeon jogeum heundeulligetjiman | Though I might sway a little when the wind blows |
+| 이 세상에 나만 혼자 있는 것 같아 | i sesange naman honja inneun geot gata | It feels like I'm the only one alone in this world |
+| 당신에게 이렇게 노래하고 있지만 | dangsinege ireoke noraehago itjiman | Even though I'm here singing to you like this |
+| 아직도 내 가슴은 두근거리고 있어 | ajikdo nae gaseumeun dugeungeorigo isseo | My heart is still fluttering |
+| 외로움도 그리움도 생각나지 않아 | oeroumdo geuriumdo saenggangnaji ana | Neither loneliness nor longing comes to mind |
+| 떠나간 것은 그냥 그대로 내버려둬 | tteonagan geoseun geunyang geudaero naebeoryeodwo | Just let what's gone stay gone |
+| 다시 한 번 해보는 거야 | dasi han beon haeboneun geoya | I'll give it one more try |
