@@ -1,0 +1,44 @@
+#+title: ラビットグレイ
+#+title_rom: Rabbit Gray
+#+artist: Eve
+#+sort_artist: Eve
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/2VEOBbzOLLFJxqkzybVczi?si=J5EADidOQZGOGFiIuqgwXA&utm_source=copy-link&sci=spotify%3Acard-config%3A6cO0JINerBFfkEFRHohQ13
+#+youtube: https://www.youtube.com/watch?v=gTR1srAlevM
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 炎天下　真昼の気温は僕の常識外 | entenka mahiru no kion wa boku no jōshikigai | Under the blazing sun, the noon heat was more than I could fathom |
+| 自転車ころがした　午前2時　白い息混じりで | jitensha korogashita gozen niji shiroi iki majiri de | I rode my bike at two in the morning, my breath coming out white |
+| 逃げ出したくなった時　いつだって | nigedashitaku natta toki itsu datte | Whenever I felt like running away |
+| ここまで走らせて　街外れの隅っこで　独り彷徨い歩いた | koko made hashirasete machihazure no sumikko de hitori samayoi aruita | I'd ride out this far and wander alone in a corner at the edge of town |
+| どこで道に迷ったの　あれがダメだったのかな | doko de michi ni mayotta no are ga dame datta no kana | Where did I lose my way? Was that what went wrong? |
+| 考え出したら　止まらない　呼吸が増してく | kangaedashitara tomaranai kokyū ga mashiteku | Once I start thinking, I can't stop, and my breathing gets faster |
+| 忘れようぜ　息を止めて | wasureyō ze iki o tomete | Let's forget it. Hold your breath |
+| ボクを連れ出してくれ | boku o tsuredashite kure | Take me out of here |
+| 回れ　回れ　言葉じゃない　キミの声聞かせてよ | maware maware kotoba ja nai kimi no koe kikasete yo | Turn, turn. Not words—I want to hear your voice |
+| 茶番劇でさ　今はそうじゃない　自分勝手ばっかしてしまおう | chabangeki de sa ima wa sō ja nai jibungatte bakka shite shimaō | It's a farce, but not now. Let's be as selfish as we want |
+| ここへ　ここへ　戻ったら　声がかすれてしまっても | koko e koko e modottara koe ga kasurete shimatte mo | Back here, back here—when we return, even if my voice goes hoarse |
+| 見失わないように　連れていかれちゃうから | miushinawanai yō ni tsurete ikarechau kara | Don't lose sight of me, because I'll be swept away |
+| 曖昧な　君の歩行は僕の常識外 | aimai na kimi no hokō wa boku no jōshikigai | Your uncertain way of walking makes no sense to me |
+| 歩幅合わせろよって　深いため息交じりで | hohaba awasero yo tte fukai tameiki majiri de | “Match my stride,” the words mingling with a deep sigh |
+| 眠れなくなった時　いつだって | nemurenaku natta toki itsu datte | Whenever I couldn't sleep |
+| ここで待ち合わせて　街はずれの隅っこへ　秘密基地まで歩いた | koko de machiawasete machihazure no sumikko e himitsu kichi made aruita | We'd meet here and walk out to our secret hideout in a corner at the edge of town |
+| どこで道に迷ったの　あれがダメだったのかな | doko de michi ni mayotta no are ga dame datta no kana | Where did I lose my way? Was that what went wrong? |
+| 考え出しても　時計の針は進んでく | kangaedashite mo tokei no hari wa susundeku | Even as I think it over, the hands of the clock keep moving |
+| 忘れようぜ　息を止めて | wasureyō ze iki o tomete | Let's forget it. Hold your breath |
+| ボクを連れ出してくれ | boku o tsuredashite kure | Take me out of here |
+| 回れ　回れ　言葉じゃない　キミの声聞かせてよ | maware maware kotoba ja nai kimi no koe kikasete yo | Turn, turn. Not words—I want to hear your voice |
+| 茶番劇でさ　今はそうじゃない　自分勝手ばっかしてしまおう | chabangeki de sa ima wa sō ja nai jibungatte bakka shite shimaō | It's a farce, but not now. Let's be as selfish as we want |
+| ここへ　ここへ　戻ったら　声がかすれてしまっても | koko e koko e modottara koe ga kasurete shimatte mo | Back here, back here—when we return, even if my voice goes hoarse |
+| 見失ったら最後　暗い底へ | miushinattara saigo kurai soko e | Lose sight and that's it—down into the dark depths |
+| 目を覚ましたってきっと退屈だって言うの | me o samashitatte kitto taikutsu datte iu no | Even if I wake up, I'll probably just say I'm bored |
+| モノクロ世界で描いた　自分自身はいないの | monokuro sekai de egaita jibun jishin wa inai no | The self I drew in that monochrome world isn't there |
+| 時間は止まったまんま　僕はなにしてるの | jikan wa tomatta manma boku wa nani shiteru no | Time is still frozen. What am I doing? |
+| 選んだ道が間違っていたとしても | eranda michi ga machigatte ita to shite mo | Even if the path I chose was the wrong one |
+| 覚ませ　覚ませ　冗談じゃない　ボクの声届けるよ | samase samase jōdan ja nai boku no koe todokeru yo | Wake up, wake up. I'm not joking. I'll make my voice reach you |
+| 茶番劇じゃない　夢がそうなら　君を忘れかけてしまっても | chabangeki ja nai yume ga sō nara kimi o wasurekakete shimatte mo | It's no farce. If that's how the dream goes, even if I start to forget you |
+| ここへ　ここへ　戻ったら　声がかすれてしまっても | koko e koko e modottara koe ga kasurete shimatte mo | Back here, back here—when we return, even if my voice goes hoarse |
+| 見失わないように　連れていかれちゃうから | miushinawanai yō ni tsurete ikarechau kara | Don't lose sight of me, because I'll be swept away |
