@@ -1,4 +1,5 @@
 #+title: ギミギミック
+#+title_rom: Gimigimic
 #+artist: RADWIMPS
 #+sort_artist: RADWIMPS
 #+language: Japanese
