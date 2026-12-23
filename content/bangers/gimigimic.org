@@ -1,0 +1,34 @@
+#+title: ギミギミック
+#+artist: RADWIMPS
+#+sort_artist: RADWIMPS
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/2X7qkdWD93eYkUBsqEbqBZ?si=P5iDTzveQ6WLN58nc2KSGA&utm_source=copy-link&sci=spotify%3Acard-config%3A4LuZoSxLMYLV7VW7WYCv1W
+#+youtube: https://www.youtube.com/watch?v=qDCETQ8z6ek
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| かつて地球は四角で　今じゃ地球は丸くて | katsute chikyū wa shikaku de ima ja chikyū wa marukute | The Earth used to be square, and now it's round |
+| 次は三角にでもなるのかな | tsugi wa sankaku ni demo naru no kana | Maybe next it'll be a triangle or something |
+| かつて人は海の子で　今じゃ人は神の子で | katsute hito wa umi no ko de ima ja hito wa kami no ko de | We used to be children of the sea, and now we're God's children |
+| 次は誰のコドモになるのかな | tsugi wa dare no kodomo ni naru no kana | I wonder whose children we'll be next |
+| 誰だっていいけど　何だっていいけど | dare datte ii kedo nan datte ii kedo | Whoever it is, whatever it is, I don't mind |
+| 明日早いから僕は眠るよ | ashita hayai kara boku wa nemuru yo | I've got an early start tomorrow, so I'm going to sleep |
+| 何億というオジャマタクシから選ばれたこの魂 | nan'oku to iu ojamatakushi kara erabareta kono tamashii | This soul, picked out of hundreds of millions of meddling tadpoles |
+| そんな奇跡を喜んでたんだよ | sonna kiseki o yorokondetan da yo | I was overjoyed at a miracle like that |
+| これぞジャンボジャンボあたりくじ　だから産声あげた時に | kore zo janbo janbo atarikuji dakara ubugoe ageta toki ni | Now that's a jumbo, jumbo jackpot. That's why, when I let out my first cry, |
+| ガッツポーズして泣き叫んで喜んでたんだろう | gattsu pōzu shite nakisakende yorokondetan darō | I must have pumped my fist and screamed for joy |
+| でも発想の転換によれば　運命の揚げ足を取れば | demo hassō no tenkan ni yoreba unmei no ageashi o toreba | But if I look at it another way, if I pick holes in fate, |
+| こんなひどい話はないだろう | konna hidoi hanashi wa nai darō | There couldn't be a more awful story |
+| あれがジャンボジャンボはずれくじだったとしたら俺は正に | are ga janbo janbo hazurekuji datta to shitara ore wa masa ni | If that was a jumbo, jumbo losing ticket, then just |
+| どんだけ運が悪いんだろう | don dake un ga waruin darō | How unlucky would that make me? |
+| 当たりだったのかな　外れだったのかな | atari datta no kana hazure datta no kana | I wonder if I won. I wonder if I lost |
+| 知る由もないけど　知りたくもないけど | shiru yoshi mo nai kedo shiritaku mo nai kedo | There's no way to know. And I don't even want to know |
+| あの時の声は　僕の産声は | ano toki no koe wa boku no ubugoe wa | That voice back then, my first cry |
+| 喜んでたのか　悲しんでたのかは | yorokondeta no ka kanashindeta no ka wa | Whether it was joy or sorrow |
+| まだ… | mada… | I still… |
+| 声を聴かせてよ　あの時の声を | koe o kikasete yo ano toki no koe o | Let me hear that voice, the voice from back then |
+| 思い出さしてよ　あの時の想いを | omoidasashite yo ano toki no omoi o | Let me remember what I felt back then |
+| きっと分かってたんだろう　きっと何もかも | kitto wakattetan darō kitto nani mo kamo | I must have understood. Surely I knew it all |
+| 喜ぶことも　悲しむことも | yorokobu koto mo kanashimu koto mo | What it was to rejoice, and what it was to grieve |

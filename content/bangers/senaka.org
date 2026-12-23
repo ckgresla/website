@@ -1,0 +1,52 @@
+#+title: 背中
+#+title_en: Back
+#+artist: adieu
+#+sort_artist: adieu
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/2yOslLeEs0aOhFNgpYkVDT?si=SluUM1uXSkW3ELndAKoy6Q&utm_source=copy-link&sci=spotify%3Acard-config%3A5FsnRRxcVIcJ17376svj67
+#+youtube: https://www.youtube.com/watch?v=21l8CSLOJbQ
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 眠気誘うテールランプ | nemuke sasou tēru ranpu | Taillights that make me drowsy |
+| 見飽きた都会の空 | miakita tokai no sora | The city sky I've grown tired of seeing |
+| 雨音は憂鬱を | amaoto wa yūutsu o | The sound of rain lets the gloom |
+| どこまでも増長する | doko made mo zōchō suru | Grow and grow without end |
+| 唐突なクラクション音 | tōtotsu na kurakushon on | A sudden blast of a horn |
+| 見えない傷に響く | mienai kizu ni hibiku | Reverberates through an unseen wound |
+| 近づいてくサイレン | chikazuiteku sairen | A siren drawing closer |
+| いつもと違う帰り道 | itsumo to chigau kaerimichi | A different way home than usual |
+| ああ今もあなたを感じてる | aa ima mo anata o kanjiteru | Ah, I can still feel you now |
+| 最後にひと目会いたい | saigo ni hitome aitai | I want to see you one last time, if only for a moment |
+| さよならの後のあなたを想う | sayonara no ato no anata o omou | I think of you after our goodbye |
+| 追いかけた背中どこへ向かう | oikaketa senaka doko e mukau | That back I chased—where is it headed? |
+| 分かれ道の先なにが見える | wakaremichi no saki nani ga mieru | What can I see beyond the fork in the road? |
+| たとえ今は分からなくても | tatoe ima wa wakaranakute mo | Even if I can't tell just yet |
+| 果てなく続くこの道の向こうへ | hatenaku tsuzuku kono michi no mukō e | Onward, down this road that never ends |
+| あなたを背負いどこまでも行ける | anata o seoi doko made mo ikeru | I can go on and on, carrying you on my back |
+| 迷うことなく歩み続ける | mayou koto naku ayumitsuzukeru | I'll keep walking without hesitation |
+| あなたはもういなくても | anata wa mō inakute mo | Even though you're no longer here |
+| 生い立ちも顔立ちも | oitachi mo kaodachi mo | The way we grew up and the way we looked |
+| どこか何故か似ていた | dokoka naze ka nite ita | Somehow, for some reason, were alike |
+| 本能がうごめいた | honnō ga ugomeita | Something in my instincts stirred |
+| やがて恋に落ちてった | yagate koi ni ochitetta | And before long I fell in love |
+| 目には見えないこと | me ni wa mienai koto | The things the eye can't see |
+| それだけを信じていた | sore dake o shinjite ita | Were the only things I believed in |
+| 愛するということ | aisuru to iu koto | What it means to love |
+| ただ教えてくれていた | tada oshiete kurete ita | That's what you were teaching me all along |
+| ああどうか忘れないでいてね | aa dōka wasurenaide ite ne | Ah, please don't forget |
+| あなたの幸せ願っている | anata no shiawase negatte iru | I'm wishing for your happiness |
+| さよならの後のあなたを想う | sayonara no ato no anata o omou | I think of you after our goodbye |
+| 追いかけた背中どこへ向かう | oikaketa senaka doko e mukau | That back I chased—where is it headed? |
+| 分かれ道の先なにが見える | wakaremichi no saki nani ga mieru | What can I see beyond the fork in the road? |
+| たとえ今は分からなくても | tatoe ima wa wakaranakute mo | Even if I can't tell just yet |
+| 果てなく続くこの道の向こうへ | hatenaku tsuzuku kono michi no mukō e | Onward, down this road that never ends |
+| あなたを背負いどこまでも行ける | anata o seoi doko made mo ikeru | I can go on and on, carrying you on my back |
+| 迷うことなく歩み続ける | mayou koto naku ayumitsuzukeru | I'll keep walking without hesitation |
+| あなたはもういなくても | anata wa mō inakute mo | Even though you're no longer here |
+| いつか会えたらもう涙にさらわれない | itsuka aetara mō namida ni sarawarenai | If we meet again someday, I won't be swept away by tears anymore |
+| どんな世界も抱きしめてくよ | donna sekai mo dakishimeteku yo | I'll go on embracing whatever world I find myself in |
+| あなたがくれた愛があるのならば | anata ga kureta ai ga aru no naraba | If I have the love you gave me, |
+| どんな未来も私を生かすでしょう | donna mirai mo watashi o ikasu deshō | It'll keep me alive, whatever the future holds |
