@@ -7,8 +7,6 @@
 #+youtube: https://www.youtube.com/watch?v=zQmxVQXnbhk
 #+year: 2026
 
-Tom Jobim, in Portuguese and English, one line of the actual song per two of these
-
 #+attr_html: :class lyrics
 | Original | English |
 |----------+---------|

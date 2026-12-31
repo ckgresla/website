@@ -7,10 +7,6 @@
 #+youtube: https://www.youtube.com/watch?v=_3COQ-lh6Hc
 #+year: 2026
 
-"We look pretty together" —> a song steeped in the In-Yeon of Sofia Lee
-
-The Spotify link is from the live album; the YouTube link is the MBC Music Camp performance.
-
 #+attr_html: :class lyrics
 | Original | Romanization | English |
 |----------+--------------+---------|
