@@ -4,7 +4,10 @@
 #+sort_artist: Kim Dong-ryul
 #+language: Korean
 #+spotify: https://open.spotify.com/track/4Hsps7T84Xax01bxqqtons?si=43410222721c4f62
+#+youtube: https://www.youtube.com/watch?v=q3l6XWSWFFI
 #+year: 2026
+
+this tune comes with so much serenity and peace, oui
 
 #+attr_html: :class lyrics
 | Original | Romanization | English |

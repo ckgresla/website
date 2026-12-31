@@ -1,0 +1,22 @@
+#+title: 첫인상
+#+title_en: First Sight
+#+artist: 김건모 (Kim Gun Mo)
+#+sort_artist: Kim Gun Mo
+#+language: Korean
+#+spotify: https://open.spotify.com/track/6WHSz6Rcu6ucy6YXcey07c
+#+youtube: https://www.youtube.com/watch?v=7I2SvDUPNZo
+#+year: 2026
+
+Spotify links to the remaster from /In My Pops & Live/; YouTube links to the studio recording. [[https://music.apple.com/us/song/1740281292][Listen to the Video Land Mix on Apple Music]].
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 긴머리 긴치마를 입은 난 너를 상상하고 있었지만 | gin meori gin chimareul ibeun nan neoreul sangsanghago isseotjiman | I'd pictured you with long hair and a long skirt, but |
+| 짧은 머리에 찢어진 청바지가 너의 첫인상이었어 | jjalbeun meorie jjijeojin cheongbajiga neoui cheodinsangieosseo | Short hair and torn jeans were my first impression of you. |
+| 조용한 음악이 흐르고 장미꽃 한송이가 놓여진 | joyonghan eumagi heureugo jangmikkot han songiga noyeojin | Soft music was playing, and a single rose lay |
+| 하연 탁자에 기대앉은 모습이 날 당황하게 만들었었지 | hayeon takjae gidaeanjeun moseubi nal danghwanghage mandeureosseotji | On the white table. The sight of you leaning against it caught me off guard. |
+| 그런 난 네가 좋았어 약속된 만남이었을꺼야 | geureon nan nega joasseo yaksokdoen mannamieosseul kkeoya | I liked you. It must have been a meeting meant to happen. |
+| 첨부터 아주 오랜 친구처럼 우린 어색함이 없었으니깐 | cheombuteo aju oraen chingucheoreom urin eosaekami eopseosseunikkan | From the start we felt like old friends, never awkward around each other. |
+| 눈빛을 보면 난 알수가 있어 아무런 말도 필요치않아 | nunbicheul bomyeon nan al suga isseo amureon maldo piryochi ana | I can tell by looking into your eyes. There's no need for words. |
+| 이런게 아마 사랑일꺼야 첫눈에 반해버린 사랑 | ireon ge ama sarangil kkeoya cheonnune banhaebeorin sarang | This must be love—the kind you fall into at first sight. |

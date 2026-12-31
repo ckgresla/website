@@ -1,0 +1,50 @@
+#+title: 우린 제법 잘 어울려요
+#+title_en: We Look Pretty Together
+#+artist: 성시경 (Syung Si-Kyung)
+#+sort_artist: Syung Si-Kyung
+#+language: Korean
+#+spotify: https://open.spotify.com/track/7LavFl7f9FwL7JSlaIjfae
+#+youtube: https://www.youtube.com/watch?v=_3COQ-lh6Hc
+#+year: 2026
+
+"We look pretty together" —> a song steeped in the In-Yeon of Sofia Lee
+
+The Spotify link is from the live album; the YouTube link is the MBC Music Camp performance.
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 저기 그대가 보이네요 | jeogi geudaega boineyo | I see you there. |
+| 오늘도 같은 시간이죠 | oneuldo gateun siganijyo | It's the same time today. |
+| 언제나 조금 젖은 머리로 날 스쳐가죠 | eonjena jogeum jeojeun meoriro nal seuchyeogajyo | You always pass by me with slightly wet hair. |
+| 살짝 미소지은 건가요 | saljjak misojieun geongayo | Did you smile slightly? |
+| 혹시 날 알아 챈 건가요 | hoksi nal ara chaen geongayo | Did you notice me? |
+| 아침을 닮은 그대 향기가 날 사로잡죠 | achimeul dalmeun geudae hyanggiga nal sarojapjyo | Your scent, which resembles the morning, captivates me. |
+| 난 궁금한 게 많죠 | nan gunggeumhan ge manchyo | I have a lot of questions. |
+| 그대 이름 그대의 목소리 온 종일 상상해요 | geudae ireum geudaeui moksori on jongil sangsanghaeyo | Your name, your voice—I imagine them all day long. |
+| 정말 서두르진 않을 거예요 | jeongmal seodureujin aneul geoyeyo | I really won't rush. |
+| 한 걸음 한 걸음씩 | han georeum han georeumssik | One step at a time, |
+| 그대가 나를 느끼게 | geudaega nareul neukkige | So you can feel me there, |
+| 사랑을 시작할까요 | sarangeul sijakalkkayo | Shall we fall in love? |
+| 내일 아침 어쩌면 | naeil achim eojjeomyeon | Tomorrow morning, maybe. |
+| 물기 어린 나무 사이로 | mulgi eorin namu sairo | Through the trees still damp with moisture, |
+| 햇살이 부서지는 거리 | haessari buseojineun geori | Sunlight breaks across the street. |
+| 투명한 그대 얼굴이 왠지 좋아 보여요 | tumyeonghan geudae eolguri waenji joa boyeoyo | Something about your clear face tells me you’re in a good mood. |
+| 기분 좋은 일이 있나요 | gibun joeun iri innayo | Did something nice happen? |
+| 가벼워 보이는 발걸음 | gabyeowo boineun balgeoreum | You look light on your feet. |
+| 살며시 부는 바람을 타고 난 다가가죠 | salmyeosi buneun barameul tago nan dagagajyo | I come closer on the gentle breeze. |
+| 참 망설였었지만 | cham mangseoryeosseotjiman | I hesitated for so long, |
+| 오늘은 꼭 얘기할래요 | oneureun kkok yaegihallaeyo | But today I'm going to tell you for sure: |
+| 눈이 참 예쁘다고 좋아한다고 | nuni cham yeppeudago joahandago | That your eyes are so pretty, and that I like you. |
+| 조금 서투르고 어색하지만 | jogeum seotureugo eosaekajiman | I'm a little clumsy and awkward, |
+| 천천히 알아가요 | cheoncheonhi aragayo | But let's get to know each other slowly. |
+| 그렇게 시작해봐요 | geureoke sijakaebwayo | Let's start out that way. |
+| 거 봐요 웃을 거면서 | geo bwayo useul geomyeonseo | See? I knew you'd smile. |
+| 내 마음을 알면서 잘 해낼 수 있겠죠 | nae maeumeul almyeonseo jal haenael su itgetjyo | You know how I feel. We can make this work, can't we? |
+| 우린 제법 잘 어울려요 | urin jebeop jal eoullyeoyo | We suit each other pretty well. |
+| 정말 서두르진 않을 거예요 | jeongmal seodureujin aneul geoyeyo | I really won't rush. |
+| 한 걸음 한 걸음씩 그대가 나를 느끼게 | han georeum han georeumssik geudaega nareul neukkige | One step at a time, so you can feel me there. |
+| 사랑을 시작할까요 | sarangeul sijakalkkayo | Shall we fall in love? |
+| 그대 곁엔 언제나 내가 있어줄게요 | geudae gyeoten eonjena naega isseojulgeyo | I will always be by your side. |
+| 변치 않을 거예요 | byeonchi aneul geoyeyo | That won't change. |
+| 우린 제법 잘 어울려요 | urin jebeop jal eoullyeoyo | We suit each other pretty well. |

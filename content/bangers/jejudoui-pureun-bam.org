@@ -1,0 +1,37 @@
+#+title: 제주도의 푸른 밤
+#+title_en: The Blue Night of Jeju Island
+#+artist: 최성원 (Choi Sung-won)
+#+sort_artist: Choi Sung-won
+#+language: Korean
+#+spotify: https://open.spotify.com/track/2ijNjZ0guPRtgq82tEye0r
+#+youtube: https://www.youtube.com/watch?v=YTE24KSi2E0
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 떠나요 둘이서 모든 걸 훌훌 버리고 | tteonayo duriseo modeun geol hulhul beorigo | Let’s leave, the two of us abandoning everything |
+| 제주도 푸른 밤 그 별 아래 | jejudo pureun bam geu byeol arae | Jeju Island, blue night, under that star |
+| 이제는 더이상 얽매이긴 우리 싫어요 | ijeneun deo isang eongmaeigin uri sireoyo | We no longer wish to be tied |
+| 신문에 TV에 월급봉투에 | sinmune TV-e wolgeupbongtue | to newspapers, to TV, to paychecks |
+| 아파트 담벼락보다는 | apateu dambyeorakbodaneun | More than apartment walls, I like |
+| 바달 볼수 있는 창문이 좋아요 | badal bol su inneun changmuni joayo | windows where you can see the sea |
+| 낑깡밭 일구고 감귤도 우리 둘이 가꿔봐요 | kkingkkangbat ilgugo gamgyuldo uri duri gakkwobwayo | Let’s cultivate citrus fields and grow tangerines together |
+| 정말로 그대가 외롭다고 느껴진다면 | jeongmallo geudaega oeropdago neukkyeojindamyeon | If you feel like you are truly lonely |
+| 떠나요 제주도 푸른 밤 하늘 아래로 | tteonayo jejudo pureun bam haneul araero | Let’s leave to Jeju Island, under the blue night sky |
+| 떠나요 둘이서 힘들게 별로 없어요 | tteonayo duriseo himdeulge byeollo eopseoyo | Let’s leave, together, it’s not that difficult |
+| 제주도 푸른 밤 그 별 아래 | jejudo pureun bam geu byeol arae | Jeju Island, blue night, under that star |
+| 그동안 우리는 오랫동안 지쳤잖아요 | geudongan urineun oraetdongan jichyeotjanayo | In the meantime, we were tired for so long |
+| 술집에 카페에 많은 사람에 | suljibe kapee maneun sarame | of pubs, of cafes, of many people |
+| 도시의 침묵보다는 | dosiui chimmukbodaneun | Rather than the silence of the city, I like |
+| 바다의 속삭임이 좋아요 | badaui soksagimi joayo | the whisper of the sea |
+| 신혼부부 밀려와 | sinhonbubu millyeowa | Newlyweds washing up, |
+| 똑같은 사진 찍기 구경하며 | ttokgateun sajin jjikgi gugyeonghamyeo | taking the same photos and tours |
+| 정말로 그대가 재미없다 느껴진다면 | jeongmallo geudaega jaemieopda neukkyeojindamyeon | If you feel like you really have no fun |
+| 떠나요 제주도 푸르메가 살고 있는 곳 | tteonayo jejudo pureumega salgo inneun got | Let’s leave, for Jeju Island, where Pureume lives |
+| 도시의 침묵보다는 | dosiui chimmukbodaneun | Rather than the silence of the city, I like |
+| 바다의 속삭임이 좋아요 | badaui soksagimi joayo | the whisper of the sea |
+| 신혼부부 밀려와 | sinhonbubu millyeowa | Newlyweds washing up, |
+| 똑같은 사진 찍기 구경하며 | ttokgateun sajin jjikgi gugyeonghamyeo | taking the same photos and tours |
+| 정말로 그대가 재미없다 느껴진다면 | jeongmallo geudaega jaemieopda neukkyeojindamyeon | If you feel like you really have no fun |
+| 떠나요 제주도 푸르메가 살고 있는 곳 | tteonayo jejudo pureumega salgo inneun got | Let’s leave, for Jeju Island, where Pureume lives |

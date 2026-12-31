@@ -1,0 +1,33 @@
+#+title: Silly Love Song
+#+artist: 최정윤 (Choi Jungyoon)
+#+sort_artist: Choi Jungyoon
+#+language: Korean
+#+spotify: https://open.spotify.com/track/0rA4F4WeGAcAHxFNgfvYWc
+#+youtube: https://www.youtube.com/watch?v=FNCcCGz444g
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 마법같은 일이 생긴거야 | mabeopgateun iri saenggin geoya | Something magical happened |
+| 심장이 두근댄단 말야 | simjangi dugeundaendan marya | My heart is pounding |
+| 넌 아주 무뚝뚝한 표정으로 | neon aju muttukttukan pyojeongeuro | You have a very blunt expression |
+| 모른척하지만 | moreun cheokajiman | I pretend not to know but |
+| 마법같은 일이란건 말야 | mabeopgateun iriran geon marya | It's like magic |
+| 순식간에 벌어진거야 | sunsikgane beoreojin geoya | It happened in an instant |
+| 너도 이런 내가 낯설겠지만 | neodo ireon naega natseolgetjiman | You might be unfamiliar with me like this, but |
+| 나도 내가 낯설어 우우우 | nado naega natseoreo u u u | I’m unfamiliar with myself too woo woo |
+| 내가 널 좋아한단 말을 | naega neol joahandan mareul | That I like you |
+| 이렇게 하고 있잖아 넌 | ireoke hago itjana neon | You're doing it like this |
+| 아무것도 모른단 표정으로 언제까지 우우우 | amugeotdo moreundan pyojeongeuro eonjekkaji u u u | How long will you keep looking like you don't know anything? |
+| 내가 널 사랑한단 말을 | naega neol saranghandan mareul | That I love you |
+| 이렇게 하고 있잖아 넌 | ireoke hago itjana neon | You're doing it like this |
+| 그렇게 바보같은 표정으로 언제까지 우우우 | geureoke babogateun pyojeongeuro eonjekkaji u u u | How long can I keep looking like a fool like that? |
+| 나도 안단 말야 이 마음이 사랑인걸 | nado andan marya i maeumi sarangingeol | I also know that this feeling is love |
+| 숨기려고 애를 써 봐도 절대 숨길 수 없어 우우우 | sumgiryeogo aereul sseo bwado jeoldae sumgil su eopseo u u u | Even if I try to hide it, I can never hide it, woo woo |
+| 내가 널 좋아한단 말을 | naega neol joahandan mareul | That I like you |
+| 이렇게 하고있잖아 넌 | ireoke hago itjana neon | You're doing it like this |
+| 눈치도 빠르면서 눈치 없는 척 언제까지 우우우 | nunchido ppareumyeonseo nunchi eomneun cheok eonjekkaji u u u | How long can I pretend to be oblivious even though I'm quick-witted? |
+| 내가 널 사랑한단 말을 | naega neol saranghandan mareul | That I love you |
+| 이렇게 하고 있잖아 넌 | ireoke hago itjana neon | You're doing it like this |
+| 아무것도 모른단 표정으로 언제까지 우우우 | amugeotdo moreundan pyojeongeuro eonjekkaji u u u | How long will you keep looking like you don't know anything? |

@@ -1,0 +1,44 @@
+#+title: 二番目のaffair
+#+title_en: Second Affair
+#+artist: Anri
+#+sort_artist: Anri
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/55lM3nYE02vTLl3B4PkLlc
+#+youtube: https://www.youtube.com/watch?v=53n84GIZmxc
+#+year: 2026
+
+a wonderful tune from her Heaven Beach album
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| I love you　それだけでかなうなら | I love you sore dake de kanau nara | I love you, if those words alone were enough |
+| とっくに想い打ち明けてるはずよ | tokku ni omoi uchiaketeru hazu yo | I would have confessed my feelings long ago |
+| あなた愛してはいけないの | anata aishite wa ikenai no | I know that I shouldn't love you |
+| それはわかっているつもりだけれど | sore wa wakatte iru tsumori da keredo | But although I understand that, it's still hard |
+| Listen Darlin'　あなただけなの | Listen Darlin' anata dake na no | Listen Darlin', you’re the only one for me |
+| 微笑むただそれだけで包む | hohoemu tada sore dake de tsutsumu | Your smile alone envelops me |
+| あなたはあまりにまぶしすぎるわ | anata wa amari ni mabushisugiru wa | You're far too dazzling |
+| So love you　恋はもどかしいもの | So love you koi wa modokashii mono | So love you, love is such a frustrating thing |
+| 全て知ったつもりで | subete shitta tsumori de | I pretend to know everything |
+| そばにいても　あなたにとって | soba ni ite mo anata ni totte | Even though I’m by your side, for you, |
+| ただの友達なのね | tada no tomodachi na no ne | I’m just a friend, aren't I? |
+| 渚すりぬけるドライブも | nagisa surinukeru doraibu mo | Even a drive slipping through the seaside |
+| 二人きりではゆるされないものよ | futari kiri de wa yurusarenai mono yo | Is something we can’t do, just the two of us |
+| せめてとなりへ行きたいと | semete tonari e ikitai to | I at least want to be next to you |
+| わざと近くへ歩み寄ってみたの | wazato chikaku e ayumiyotte mita no | So I intentionally walk closer |
+| Listen Darlin'　大事なセリフを | Listen Darlin' daiji na serifu o | Listen Darlin', the important lines, |
+| 潮風かきけすように走る | shiokaze kakikesu yō ni hashiru | Run by like they're erased by the sea breeze |
+| 言えない言葉を抱きしめたまま | ienai kotoba o dakishimeta mama | Holding onto the words I cannot say |
+| そうよ　わたしあなたにとって | sō yo watashi anata ni totte | That's right; to you, I’m |
+| きっと二番目なのね | kitto nibanme na no ne | Probably only your second choice |
+| Look at Darlin'　夕陽が沈むわ | Look at Darlin' yūhi ga shizumu wa | Look at Darlin’, the sunset sinks |
+| 黄昏　海をてらして恋の時間に | tasogare umi o terashite koi no jikan ni | Dusk illuminates the sea as the time for romance |
+| 私は何もできない | watashi wa nani mo dekinai | I can do nothing |
+| So love you　恋はもどかしいもの | So love you koi wa modokashii mono | So love you, love is such a frustrating thing |
+| 全て知ったつもりで | subete shitta tsumori de | I pretend to know everything |
+| そばにいても　あなたにとって | soba ni ite mo anata ni totte | Even though I’m by your side, for you, |
+| ただの友達なの… | tada no tomodachi na no… | I’m just a friend... |
+| そうよ　わたしあなたにとって | sō yo watashi anata ni totte | That's right; to you, I’m |
+| きっと二番目なのね | kitto nibanme na no ne | Probably only your second choice |
+| だけどあなた　わたしにとって | dakedo anata watashi ni totte | But you, to me… |

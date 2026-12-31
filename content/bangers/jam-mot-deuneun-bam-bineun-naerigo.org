@@ -1,0 +1,66 @@
+#+title: 잠 못 드는 밤 비는 내리고
+#+title_en: Sleepless Rainy Night
+#+artist: 김건모 (Kim Gun Mo)
+#+sort_artist: Kim Gun Mo
+#+language: Korean
+#+spotify: https://open.spotify.com/track/58sVlTaNMztV5Pvd6JbpAC
+#+youtube: https://www.youtube.com/watch?v=llY4UtFtrgM
+#+year: 2026
+
+sang by IU and the original gent
+
+Spotify links to Kim Gun Mo’s remaster from /In My Pops & Live/; YouTube links to his studio recording.
+
+IU's cover: [[https://open.spotify.com/track/546tamGotuR5Mhbe35ONAv][Spotify]] · [[https://www.youtube.com/watch?v=m7mvpe1fVa4][1theK performance video]]
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 창밖을 보면 비는 오는데 | changbakkeul bomyeon bineun oneunde | Outside the window, rain is falling |
+| 괜시리 마음만 울적해 | gwaensiri maeumman uljeokae | And my heart feels sad for no reason |
+| 울적한 마음을 달랠 수가 없네 | uljeokan maeumeul dallael suga eomne | I can’t comfort my heart |
+| 잠도 오지 않는 밤에 | jamdo oji anneun bame | On this sleepless night |
+| 슬픈 노래는 듣고 싶지 않아 | seulpeun noraeneun deutgo sipji ana | I don’t want to listen to a sad song |
+| 내 마음속에 잠들어있는 | nae maeumsoge jamdeureoinneun | Because then the sleeping you in my heart |
+| 네가 다시 나를 찾아와 | nega dasi nareul chajawa | Will come to me again |
+| 나는 긴긴밤을 잠 못 들 것 같아 | naneun ginginbameul jam mot deul geot gata | I don’t think I can sleep through this long night |
+| 창밖에 비가 내리면 | changbakke biga naerimyeon | When the rain falls outside the window |
+| 우두커니 창가에 기대어 앉아 | udukeoni changgae gidaeeo anja | I lean and sit against the windowsill |
+| 기타를 퉁기며 노래를 불렀지 | gitareul tunggimyeo noraereul bulleotji | Playing the guitar and singing |
+| 네가 즐겨듣던 그 노래 | nega jeulgyeodeutdeon geu norae | The song you used to like |
+| 창밖을 보면 비는 오는데 | changbakkeul bomyeon bineun oneunde | Outside the window, rain is falling |
+| 괜시리 마음만 울적해 | gwaensiri maeumman uljeokae | And my heart feels sad for no reason |
+| 울적한 마음을 달랠 수가 없네 | uljeokan maeumeul dallael suga eomne | I can’t comfort my heart |
+| 잠도 오지 않는 밤에 | jamdo oji anneun bame | On this sleepless night |
+| 이젠 나의 희미한 기억 속에 | ijen naui huimihan gieok soge | Now in my faded memories |
+| 너는 점점 더 멀어져 가고 | neoneun jeomjeom deo meoreojyeo gago | You are getting farther away |
+| 너의 슬픈 미소만이 나의 마음속에 | neoui seulpeun misomani naui maeumsoge | Only your sad smile remains in my heart |
+| 가득 남아 흐르고 있어 | gadeuk nama heureugo isseo | As it fills me up and flows |
+| 이렇게 비가 오는 밤이면 | ireoke biga oneun bamimyeon | On a night where it rains like this |
+| 너는 나를 더욱 슬퍼지게 해 | neoneun nareul deouk seulpeojige hae | You make me even sadder |
+| 언제나 즐겨듣던 그 노래가 | eonjena jeulgyeodeutdeon geu noraega | The song you used to like |
+| 내 귓가에 아직 남아있는데 | nae gwitgae ajik nama inneunde | It still remains in my ears |
+| 이렇게 비가 오는 밤이면 | ireoke biga oneun bamimyeon | On a night where it rains like this |
+| 내 지친 그리움으로 널 만나고 | nae jichin geuriumeuro neol mannago | My tired longing goes to you |
+| 이 비가 그치고 나면 | i biga geuchigo namyeon | After the rain stops |
+| 난 너를 찾아 떠나갈 거야 | nan neoreul chaja tteonagal geoya | I will go looking for you |
+| 두 눈을 감고 잠을 청해도 | du nuneul gamgo jameul cheonghaedo | I close my eyes and try to sleep |
+| 비 오는 소리만 처량해 | bi oneun soriman cheoryanghae | But I can only hear the sound of the rain |
+| 비 오는 소리에 내 마음 젖었네 | bi oneun sorie nae maeum jeojeonne | My heart is drenched at the sound of the rain |
+| 잠도 오지 않는 밤에 | jamdo oji anneun bame | On this sleepless night |
+| 이젠 나의 희미한 기억 속에 | ijen naui huimihan gieok soge | Now in my faded memories |
+| 너는 점점 더 멀어져 가고 | neoneun jeomjeom deo meoreojyeo gago | You are getting farther away |
+| 너의 슬픈 미소만이 나의 마음속에 | neoui seulpeun misomani naui maeumsoge | Only your sad smile remains in my heart |
+| 가득 남아 흐르고 있어 | gadeuk nama heureugo isseo | As it fills me up and flows |
+| 이렇게 비가 오는 밤이면 | ireoke biga oneun bamimyeon | On a night where it rains like this |
+| 너는 나를 더욱 슬퍼지게 해 | neoneun nareul deouk seulpeojige hae | You make me even sadder |
+| 언제나 즐겨듣던 그 노래가 | eonjena jeulgyeodeutdeon geu noraega | The song you used to like |
+| 내 귓가에 아직 남아있는데 | nae gwitgae ajik nama inneunde | It still remains in my ears |
+| 이렇게 비가 오는 밤이면 | ireoke biga oneun bamimyeon | On a night where it rains like this |
+| 내 지친 그리움으로 널 만나고 | nae jichin geuriumeuro neol mannago | My tired longing goes to you |
+| 이 비가 그치고 나면 | i biga geuchigo namyeon | After the rain stops |
+| 난 너를 찾아 떠나갈 거야 | nan neoreul chaja tteonagal geoya | I will go looking for you |
+| 비가 오는 밤이면 | biga oneun bamimyeon | On a night where it rains like this |
+| 내 지친 그리움으로 널 만나고 | nae jichin geuriumeuro neol mannago | My tired longing goes to you |
+| 비가 그치고 나면 | biga geuchigo namyeon | After the rain stops |
+| 난 너를 찾아 떠나갈 거야 | nan neoreul chaja tteonagal geoya | I will go looking for you |

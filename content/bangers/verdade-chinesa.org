@@ -1,0 +1,34 @@
+#+title: Verdade Chinesa
+#+title_en: Chinese Truth
+#+artist: Emílio Santiago
+#+sort_artist: Emilio Santiago
+#+language: Portuguese
+#+spotify: https://open.spotify.com/track/7BuxRSKVtfKDFiDNmW6Z0G
+#+youtube: https://www.youtube.com/watch?v=krpilKARsDk
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | English |
+|----------+---------|
+| Era só isso que eu queria da vida | That's all I wanted from life |
+| Uma cerveja, uma ilusão atrevida | A beer, a cheeky illusion |
+| Que me dissesse uma verdade chinesa | Tell me a Chinese truth |
+| Com uma intenção de um beijo doce na boca | With an intention of a sweet kiss on the mouth |
+| A tarde cai, noite levanta a magia | The afternoon falls, night lifts the magic |
+| Quem sabe a gente vai se ver outro dia | Who knows, maybe we'll see each other another day |
+| Quem sabe o sonho vai ficar na conversa | Who knows, maybe the dream will stay in the conversation |
+| Quem sabe até a vida pague essa promessa | Who knows, maybe even life will pay off this promise. |
+| Muita coisa a gente faz | We do a lot of things |
+| Seguindo o caminho que o mundo traçou | Following the path the world has set |
+| Seguindo a cartilha que alguém ensinou | Following the guide that someone taught |
+| Seguindo a receita da vida normal | Following the recipe for normal life |
+| Mas o que é vida afinal? | But what is life after all? |
+| Será que é fazer o que o mestre mandou? | Is it doing what the master said? |
+| É comer o pão que o diabo amassou | It's eating the bread that the devil kneaded |
+| Perdendo da vida o que tem de melhor | Losing the best of life |
+| Senta, se acomoda, à vontade, tá em casa | Sit down, make yourself comfortable, you’re at home |
+| Toma um copo, dá um tempo, | Have a drink, take a break, |
+| que a tristeza vai passar | that the sadness will pass |
+| Deixa, pra amanhã tem muito tempo | Leave it, there's plenty of time for tomorrow |
+| O que vale é o sentimento, | What counts is the feeling, |
+| E o amor que a gente tem no coração | And the love that we have in our hearts |

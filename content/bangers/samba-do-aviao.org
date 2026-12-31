@@ -1,0 +1,36 @@
+#+title: Samba do Avião
+#+title_en: Song of the Jet
+#+artist: Antônio Carlos Jobim
+#+sort_artist: Tom Jobim
+#+language: Portuguese
+#+spotify: https://open.spotify.com/track/5m5orbuXzvNM8C5EWlVQtq
+#+youtube: https://www.youtube.com/watch?v=zQmxVQXnbhk
+#+year: 2026
+
+Tom Jobim, in Portuguese and English, one line of the actual song per two of these
+
+#+attr_html: :class lyrics
+| Original | English |
+|----------+---------|
+| Um, dois, um, dois, três, já | One, two, one, two, three, now |
+| Minha alma canta | My soul sings |
+| Vejo o Rio de Janeiro | I see Rio de Janeiro |
+| Estou morrendo de saudade | I'm dying of longing |
+| Rio teu mar, praias sem fim | River your sea, endless beaches |
+| Rio você foi feito pra mim | Rio you were made for me |
+| Cristo Redentor | Christ the Redeemer |
+| Braços abertos sobre a Guanabara | Open arms over Guanabara |
+| Este samba é só porque | This samba is just because |
+| Rio eu gosto de você | Rio I like you |
+| A morena vai sambar | The brunette will samba |
+| Seu corpo todo balançar | Your whole body sway |
+| Rio de sol, de céu, de mar | Rio your sun, sky, sea |
+| Dentro de mais um minuto | In another minute |
+| Estaremos no Galeao | We will be at Galeao |
+| Este samba é só porque | This samba is just because |
+| Rio eu gosto de você | Rio I like you |
+| A morena vai sambar | The brunette will samba |
+| Seu corpo todo balançar | Your whole body sway |
+| Aperte o cinto, vamos chegar | Fasten your seatbelt, we're coming |
+| Água brilhando, olha a pista chegando | Water shining, look at the runway coming |
+| E vamos nós aterrar | And let's land |

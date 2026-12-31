@@ -4,6 +4,7 @@
 #+sort_artist: Vinícius de Moraes
 #+language: Portuguese
 #+spotify: https://open.spotify.com/track/5yogxVjCyM2HFP2bzGZ7Mj
+#+youtube: https://www.youtube.com/watch?v=5COwRYGAavg
 #+year: 2026
 
 with all works from Vinicius de Moraes, you need to take a deep breath before listening to this song.

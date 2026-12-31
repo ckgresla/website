@@ -1,0 +1,39 @@
+#+title: 단발머리
+#+title_en: Short Hair
+#+artist: 조용필 (Cho Yong Pil)
+#+sort_artist: Cho Yong Pil
+#+language: Korean
+#+spotify: https://open.spotify.com/track/189LjPCuBvhXBna8YU4lKT
+#+youtube: https://www.youtube.com/watch?v=43nmgwdMu54
+#+year: 2026
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 그 언젠가 나를 위해 | geu eonjenga nareul wihae | for me someday |
+| 꽃다발을 전해주던 그 소녀 | kkotdabareul jeonhaejudeon geu sonyeo | The girl who gave me a bouquet of flowers |
+| 오늘따라 왜 이렇게 그 소녀가 보고싶을까 | oneulttara wae ireoke geu sonyeoga bogosipeulkka | Why do I miss that girl so much today? |
+| 비에 젖은 풀잎처럼 단발머리 곱게 빗은 그소녀 | bie jeojeun pullipcheoreom danbalmeori gopge biseun geu sonyeo | The girl with short hair combed as finely as a blade of grass wet in the rain |
+| 반짝이는 눈망울이 내 마음에 되살아 나네 | banjjagineun nunmanguri nae maeume doesara nane | Your sparkling eyes come back to life in my heart |
+| 내 마음 외로워질때면 | nae maeum oerowojil ttaemyeon | When my heart gets lonely |
+| 그날을 생각하고 | geunareul saenggakhago | Thinking about that day |
+| 그날이 그리워질때면 | geunari geuriwojil ttaemyeon | When I miss that day |
+| 꿈길을 헤매는데 | kkumgireul hemaeneunde | I'm wandering in a dream |
+| 오, 못잊을 그리움 남기고 | o, monnijeul geurium namgigo | Oh, I leave behind an unforgettable longing |
+| 그 소녀 데려간 세월이 미워라, 오, 오 | geu sonyeo deryeogan sewori miwora, o, o | I hate the years that took that girl, oh, oh |
+| 그 언젠가 나를 위해 | geu eonjenga nareul wihae | for me someday |
+| 꽃다발을 전해주던 그 소녀 | kkotdabareul jeonhaejudeon geu sonyeo | The girl who gave me a bouquet of flowers |
+| 오늘따라 왜 이렇게 그 소녀가 보고싶을까 | oneulttara wae ireoke geu sonyeoga bogosipeulkka | Why do I miss that girl so much today? |
+| 비에 젖은 풀잎처럼 단발머리 곱게 빗은 그소녀 | bie jeojeun pullipcheoreom danbalmeori gopge biseun geu sonyeo | The girl with short hair combed as finely as a blade of grass wet in the rain |
+| 반짝이는 눈망울이 내 마음에 되살아 나네 | banjjagineun nunmanguri nae maeume doesara nane | Your sparkling eyes come back to life in my heart |
+| 오, 내 마음 외로워질때면 | o, nae maeum oerowojil ttaemyeon | Oh, when my heart gets lonely |
+| 그날을 생각하고 | geunareul saenggakhago | Thinking about that day |
+| 그날이 그리워질때면 | geunari geuriwojil ttaemyeon | When I miss that day |
+| 꿈길을 헤매는데 | kkumgireul hemaeneunde | I'm wandering in a dream |
+| 오, 못잊을 그리움 남기고 | o, monnijeul geurium namgigo | Oh, I leave behind an unforgettable longing |
+| 그 소녀 데려간 세월이 미워라, 오, 오 | geu sonyeo deryeogan sewori miwora, o, o | I hate the years that took that girl, oh, oh |
+| 그 언젠가 나를 위해 | geu eonjenga nareul wihae | for me someday |
+| 꽃다발을 전해주던 그 소녀 | kkotdabareul jeonhaejudeon geu sonyeo | The girl who gave me a bouquet of flowers |
+| 오늘따라 왜 이렇게 그 소녀가 보고싶을까 | oneulttara wae ireoke geu sonyeoga bogosipeulkka | Why do I miss that girl so much today? |
+| 비에 젖은 풀잎처럼 단발머리 곱게 빗은 그소녀 | bie jeojeun pullipcheoreom danbalmeori gopge biseun geu sonyeo | The girl with short hair combed as finely as a blade of grass wet in the rain |
+| 반짝이는 눈망울이 내 마음에 되살아 | banjjagineun nunmanguri nae maeume doesara | Your sparkling eyes come back to life in my heart |
