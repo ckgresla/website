@@ -1,0 +1,33 @@
+#+title: PARK Ave. 1981
+#+artist: EPO
+#+sort_artist: EPO
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/0RRYgIGIL9pJv0Zg8Es4kG?si=4lIaAdV_RZCrNDIWdbqMcQ&utm_source=copy-link&sci=spotify%3Acard-config%3A13uUBx74xTBFgChbf3v9JN
+#+youtube: https://www.youtube.com/watch?v=ITToPO-6FEU
+#+year: 2027
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| 金色の日ざしはじかせ | kin'iro no hizashi hajikase | Scattering the golden sunlight |
+| 駆けて　行くわ | kakete iku wa | I run on ahead |
+| パーク・アベニュー過ぎれば | pāku abenyū sugireba | Once I'm past Park Avenue |
+| あなたの　街よ | anata no machi yo | I'll be in your neighborhood |
+| ローラー　はいた　子供達 | rōrā haita kodomotachi | Kids on roller skates |
+| おませな　口笛 | omase na kuchibue | Whistling like little grown-ups |
+| 鳴らし通り過ぎてく | narashi tōrisugiteku | Go rolling past |
+| 光のアーチくぐりぬけ | hikari no āchi kugurinuke | Slip through the arch of light |
+| はじけて　ごらん耳元で | hajikete goran mimimoto de | Go on, burst into life right by my ear |
+| レモン・ライムの青い風 | remon raimu no aoi kaze | Fresh green lemon-lime breeze |
+| この胸のときめき静めて | kono mune no tokimeki shizumete | Quiet the flutter in my chest |
+| 風がどこからか運んだ | kaze ga doko kara ka hakonda | The wind carried it from somewhere |
+| 恋の予感 | koi no yokan | A feeling that love is on its way |
+| パーク・アベニュー過ぎれば | pāku abenyū sugireba | Once I'm past Park Avenue |
+| あなたに会える | anata ni aeru | I'll get to see you |
+| 時を刻む　日時計も | toki o kizamu hidokei mo | The sundial keeps time |
+| 昼下りの影を | hirusagari no kage o | The early afternoon shadows |
+| 今日も指さしている | kyō mo yubisashite iru | It points to them again today |
+| キャラコのシャツに夏帽子 | kyarako no shatsu ni natsubōshi | Calico shirts and summer hats |
+| 木陰で語る　ふたりづれ | kokage de kataru futarizure | Two people talking in the shade of a tree |
+| レモン・ライムの青い風 | remon raimu no aoi kaze | Fresh green lemon-lime breeze |
+| この胸のときめき静めて | kono mune no tokimeki shizumete | Quiet the flutter in my chest |

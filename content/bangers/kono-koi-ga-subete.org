@@ -1,0 +1,56 @@
+#+title: この恋がすべて
+#+title_en: This Love Is Everything
+#+artist: 佐藤聖子 (Seiko Sato)
+#+sort_artist: Seiko Sato
+#+language: Japanese
+#+spotify: https://open.spotify.com/track/6GncjGGCPu0lWTR9oya22C?si=W3OQ7nyMTVqfARt9vGCtKg&utm_source=copy-link&sci=spotify%3Acard-config%3A1r3OuePqV293WDIdkBRjfd
+#+youtube: https://www.youtube.com/watch?v=zLpsmg3W1qE
+#+year: 2027
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| なくしたのは 友達だった | nakushita no wa tomodachi datta | What I lost was a friend |
+| 横取りをした あたし | yokodori o shita atashi | I was the one who stole you away |
+| あんな勇気 見たことない | anna yūki mita koto nai | I'd never seen courage like that |
+| 信じられない 昨日 | shinjirarenai kinō | I still can't believe what happened yesterday |
+| キスをする 夜明けを見る | kisu o suru yoake o miru | We kiss and watch the dawn |
+| 二人きり すごく 愛してる | futari kiri sugoku aishiteru | Just the two of us. I love you so much |
+| 怒った顔も 眠った顔も | okotta kao mo nemutta kao mo | Your angry face and your sleeping face, too |
+| この恋がすべて | kono koi ga subete | This love is everything |
+| 次に泣くのが | tsugi ni naku no ga | Even if the next one to cry |
+| あたしだとしても | atashi da to shite mo | Is me |
+| ふりむかない | furimukanai | I won't look back |
+| うわさ話 悪者だね | uwasabanashi warumono da ne | People are talking. I'm the villain, aren't I? |
+| 少しゆっくり 歩く | sukoshi yukkuri aruku | I walk a little more slowly |
+| あなたが手をにぎりしめる | anata ga te o nigirishimeru | You hold my hand tight |
+| それだけでいい 今は | sore dake de ii ima wa | For now, that's enough |
+| はじまりは 誰にだって | hajimari wa dare ni datte | How it all begins, no one |
+| わからない | wakaranai | Can know |
+| すごく つらかった | sugoku tsurakatta | It hurt so much |
+| あの日の気持ち | ano hi no kimochi | What I felt that day |
+| 悩んだ気持ち | nayanda kimochi | How torn I was |
+| この恋がすべて | kono koi ga subete | This love is everything |
+| 誰が泣いても | dare ga naite mo | No matter who cries |
+| 欲しいものがある | hoshii mono ga aru | There's something I want |
+| とめられないの | tomerarenai no | I can't stop myself |
+| 運命はきっと | unmei wa kitto | Surely fate |
+| 自分しだいね | jibun shidai ne | Is up to us |
+| どんなかたちにも | donna katachi ni mo | Whatever shape we choose |
+| 変えてゆける | kaete yukeru | We can make it take that shape |
+| あたしの全部で | atashi no zenbu de | With all that I am |
+| 愛していたい | aishite itai | I want to keep loving you |
+| あなたと笑って | anata to waratte | Laughing with you |
+| あなたを守って | anata o mamotte | And keeping you safe |
+| 運命はきっと | unmei wa kitto | Surely fate |
+| 自分しだいね | jibun shidai ne | Is up to us |
+| どんなかたちにも | donna katachi ni mo | Whatever shape we choose |
+| 変えてゆける | kaete yukeru | We can make it take that shape |
+| この恋がすべて | kono koi ga subete | This love is everything |
+| 誰が泣いても | dare ga naite mo | No matter who cries |
+| 欲しいものがある | hoshii mono ga aru | There's something I want |
+| とめられないの | tomerarenai no | I can't stop myself |
+| この恋がすべて | kono koi ga subete | This love is everything |
+| 次に泣くのが | tsugi ni naku no ga | Even if the next one to cry |
+| あたしだとしても | atashi da to shite mo | Is me |
+| ふりむかない | furimukanai | I won't look back |
