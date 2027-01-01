@@ -1,0 +1,48 @@
+#+title: Happy New Year... With You
+#+artist: 윤종신 (Yoon Jong Shin) & 김광민 (Kim Kwang Min)
+#+sort_artist: Yoon Jong Shin
+#+language: Korean
+#+spotify: https://open.spotify.com/track/3L2XStmwuiO62YUTPUdE1j?si=53It7lnhT8uJFBixSc_xzQ&utm_source=copy-link&sci=spotify%3Acard-config%3A76p9pJGDA2qpIltSOkMJXS
+#+youtube: https://youtu.be/kdLp-GgGNl4?is=OP-rdni9DLSOuKI0
+#+year: 2027
+
+#+attr_html: :class lyrics
+| Original | Romanization | English |
+|----------+--------------+---------|
+| Happy new year | Happy new year | Happy New Year |
+| 내가 사랑하는 모든 사람 | naega saranghaneun modeun saram | To everyone I love |
+| 그 어디에 있던 누구와 함께던 | geu eodie itdeon nuguwa hamkkedeon | Wherever you are, whoever you're with |
+| 행복해 소복히 쌓인 눈 위에 | haengbokae soboki ssain nun wie | Be happy. On the softly fallen snow, |
+| 그대에 발자국은 길이 되어 | geudaee baljagugeun giri doeeo | Your footprints become a path |
+| 언젠가 따라가리 언젠가 만나주오 | eonjenga ttaragari eonjenga mannajuo | Someday I'll follow it. Please meet me someday |
+| 천천히 가 지치지마 | cheoncheonhi ga jichijima | Go slowly. Don't wear yourself out |
+| Happy new year | Happy new year | Happy New Year |
+| 한번쯤은 보고싶은 사람 | han beonjjeumeun bogosipeun saram | To the one I'd like to see at least once |
+| 그 어디에 있던 누가 감싸주던 | geu eodie itdeon nuga gamssajudeon | Wherever you are, whoever holds you |
+| 믿을게 더 없이 잘산다고 | mideulge deo eopsi jalsandago | I'll believe you're doing as well as can be |
+| 내가 할 수 있는건 단 그것뿐 | naega hal su inneun geon dan geugeotppun | That's the only thing I can do |
+| 오 멜로디여 날아 저 멀리 날아올라 | o mellodiyeo nara jeo meolli naraolla | Oh, melody, fly. Rise up and fly far away |
+| 내소식 좀 전해주오 우리 | nae sosik jom jeonhaejuo uri | Please carry news of me |
+| 이제 꽤나 흘러왔어요 그때가 아련해져요 | ije kkwaena heulleowasseoyo geuttaega aryeonhaejyeoyo | It's been quite a while now, and those days are growing hazy |
+| 우리 그때도 뭔가를 소원했겠지 | uri geuttaedo mwongareul sowonhaetgetji | We must have wished for something back then, too |
+| 거꾸로 열부터 세던 그때 그밤에 모였던 우리 | geokkuro yeolbuteo sedeon geuttae geu bame moyeotdeon uri | We gathered that night and counted down from ten |
+| 이제는 어린소원 이뤄주는게 소원 | ijeneun eorin sowon irwojuneun ge sowon | Now my wish is to make those childhood wishes come true |
+| 우리 미워하지말아요 우리 오해하지 말아요 | uri miwohaji marayo uri ohaehaji marayo | Let's not hate each other. Let's not misunderstand each other |
+| 그대 하나가 하나가 내겐 소중해 | geudae hanaga hanaga naegen sojunghae | Each and every one of you is precious to me |
+| 우리 같이가요 일년 너무 막연한 세월의 조각 | uri gachi gayo illyeon neomu magyeonhan sewolui jogak | Let's go on together. A year is such an elusive piece of time |
+| 그 한조각이라도 with you | geu han jogagirado with you | Even if it's just that one piece, with you |
+| Happy new year | Happy new year | Happy New Year |
+| 잊어야할 일이 많은 사람 | ijeoya hal iri maneun saram | To the one who has so much to forget |
+| 그 어디를 가도 마구 떠올라도 | geu eodireul gado magu tteoollado | Even if it all comes rushing back wherever you go |
+| 걱정마 결국 지나가고 말아 | geokjeong ma gyeolguk jinagago mara | Don't worry. It'll pass in the end |
+| 잊으려면 말자고 찾아와줘 | ijeuryeomyeon maljago chajawajwo | If you're trying to forget, come find me and say we shouldn't |
+| 따뜻한 수다쟁이 널 위해 떠들게 | ttatteutan sudajaengi neol wihae tteodeulge | I'll be your warmhearted chatterbox and talk away for you |
+| 건배할게 다 잊기를 우리 | geonbaehalge da itgireul uri | I'll raise a glass and hope we can forget it all |
+| 이제 꽤나 흘러왔어요 그때가 아련해져요 | ije kkwaena heulleowasseoyo geuttaega aryeonhaejyeoyo | It's been quite a while now, and those days are growing hazy |
+| 우리 그때도 뭔가를 소원했겠지 | uri geuttaedo mwongareul sowonhaetgetji | We must have wished for something back then, too |
+| 거꾸로 열부터 세던 그때 그밤에 모였던 우리 | geokkuro yeolbuteo sedeon geuttae geu bame moyeotdeon uri | We gathered that night and counted down from ten |
+| 이제는 어린소원 이뤄주는게 소원 | ijeneun eorin sowon irwojuneun ge sowon | Now my wish is to make those childhood wishes come true |
+| 우리 미워하지말아요 우리 오해하지 말아요 | uri miwohaji marayo uri ohaehaji marayo | Let's not hate each other. Let's not misunderstand each other |
+| 그대 하나가 하나가 내겐 소중해 | geudae hanaga hanaga naegen sojunghae | Each and every one of you is precious to me |
+| 우리 같이가요 일년 너무 막연한 세월의 조각 | uri gachi gayo illyeon neomu magyeonhan sewolui jogak | Let's go on together. A year is such an elusive piece of time |
+| 그 한조각이라도 with you | geu han jogagirado with you | Even if it's just that one piece, with you |
